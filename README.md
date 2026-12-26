@@ -1,6 +1,6 @@
 <!-- B10-UAS-NAV-BEGIN -->
 <h1 align="center">
-  Machine Learning | Project B10 - Kelompok 5
+  Machine Learning | Project B10 - Kelompok 5s
 </h1>
 
 <p align="center">
