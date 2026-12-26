@@ -1,6 +1,6 @@
 # Milestone 7
-- [Minggu 14 - Interpretasi global/lokal, evaluasi ulang dan diagnosis F04](Milestone_7_Minggu_14.pdf) (9 halaman)
-- [Minggu 15 - Reproduksibilitas, hasil akhir UTS-UAS dan kesimpulan](Milestone_7_Minggu_15.pdf) (10 halaman)
+- [Minggu 14 - Interpretasi global/lokal, evaluasi ulang dan diagnosis F04](Milestone_7_Minggu_14.pdf) (7 halaman)
+- [Minggu 15 - Reproduksibilitas, hasil akhir UTS-UAS dan kesimpulan](Milestone_7_Minggu_15.pdf) (5 halaman)
 
 ## Bukti hasil notebook
 

@@ -1,5 +1,5 @@
 # Milestone 4
-- [Minggu 11 - Pengembangan One-Class SVM dan perbandingan lima model](Milestone_4_Minggu_11.pdf) (4 halaman)
+- [Minggu 11 - Pengembangan One-Class SVM dan perbandingan lima model](Milestone_4_Minggu_11.pdf) (3 halaman)
 
 ## Bukti hasil notebook
 

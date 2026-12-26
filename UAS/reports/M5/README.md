@@ -1,5 +1,5 @@
 # Milestone 5
-- [Minggu 12 - Diagnosis kesalahan, segmen, threshold, label dan robustness](Milestone_5_Minggu_12.pdf) (11 halaman)
+- [Minggu 12 - Diagnosis kesalahan, segmen, threshold, label dan robustness](Milestone_5_Minggu_12.pdf) (8 halaman)
 
 ## Bukti hasil notebook
 

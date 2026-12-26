@@ -18,6 +18,8 @@ Dosen pengampu: Dr. Al Hamidy Hazidar, S.Kom., M.I.T.
 
 ## Milestone UAS (M2-M7)
 
+**[Instruksi Milestone UAS Machine Learning (PDF)](INSTRUKSI%20MILESTONE%20UAS%20MACHINE%20LEARNING.pdf)**
+
 Klik laporan per minggu untuk membuka PDF lengkap, termasuk cover, capaian dan bukti asli. M7 meliputi dua pertemuan.
 
 | Minggu | Milestone | Fokus | Laporan PDF | Dokumentasi |
