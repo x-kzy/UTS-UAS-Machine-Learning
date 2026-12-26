@@ -52,17 +52,3 @@ Model final UAS: PCA + K-Means (2 cluster, PCA 90%; 10 fitur input menjadi 5 dim
 | Model | [Konfigurasi](models/model_config.json) · [Cara menghasilkan artifact model](models/final_model/README.md) |
 | Laporan | [7 PDF milestone dan laporan final](reports/README.md) |
 | Reproduksibilitas | [Environment](reproducibility/environment.txt) · [Random state](reproducibility/random_state.md) · [Config](reproducibility/experiment_config.json) · [Cara run](reproducibility/run_instructions.md) |
-
-## Cara menjalankan
-Buka notebook final di Colab dan pilih Run all, atau ikuti [panduan lokal](reproducibility/run_instructions.md).
-
-**Bukti asli, bukan data buatan:** notebook final dan laporan PDF asli tidak berubah; grafik PNG dan tabel tampilan diekstrak dari output notebook. Dataset besar serta file model joblib tidak ada pada lampiran; keduanya dihasilkan atau diperoleh saat notebook dijalankan. Tidak ada klaim kesiapan produksi. Seluruh label anomali evaluasi merupakan proxy laporan gangguan.
-
-<details>
-<summary>Provenance dan integritas data</summary>
-
-- Notebook SHA-256: `157fdb12515a8822ae8943c722783d0fd09d06232772a7629674fe8b512fe76a`
-- Laporan PDF SHA-256: `d1891f350b55924334a113cbb8a29d81124c71a7dafb871fac678956b6a6a017`
-- [Manifest seluruh output](results/output_manifest.json)
-- Artefak PDF milestone memuat bagian asli laporan final dan ringkasan yang bersumber dari laporan/notebook.
-</details>
