@@ -4,8 +4,6 @@
 | [![Versi UTS](https://img.shields.io/badge/BUKA-VERSI%20UTS-64748b?style=for-the-badge)](https://github.com/x-kzy/UTS-UAS-Machine-Learning/tree/070d0ac4fbf5ad8c0dae7fc0d320ca8277dbe0ae) | [![Versi UAS](https://img.shields.io/badge/BUKA-VERSI%20UAS-167d56?style=for-the-badge)](UAS/README.md) |
 | :---: | :---: |
 
-## Versi UTS asli
-
 <!-- B10-UAS-NAV-END -->
 
 
