@@ -1,5 +1,5 @@
 # Milestone 6
-- [Minggu 13 - Tuning, matriks perbandingan, pembekuan model dan benchmark](Milestone_6_Minggu_13.pdf) (7 halaman)
+- [Minggu 13 - Tuning, matriks perbandingan, pembekuan model dan benchmark](Milestone_6_Minggu_13.pdf) (9 halaman)
 
 ## Bukti hasil notebook
 

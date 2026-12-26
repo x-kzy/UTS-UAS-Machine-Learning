@@ -1,5 +1,5 @@
 # Milestone 2
-- [Minggu 9 - Review UTS, baseline dan pengembangan GMM](Milestone_2_Minggu_09.pdf) (4 halaman)
+- [Minggu 9 - Review UTS, baseline dan pengembangan GMM](Milestone_2_Minggu_09.pdf) (5 halaman)
 
 ## Bukti hasil notebook
 

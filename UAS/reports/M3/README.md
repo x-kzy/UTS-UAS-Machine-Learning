@@ -1,5 +1,5 @@
 # Milestone 3
-- [Minggu 10 - Analisis distribusi, rekayasa dan seleksi fitur](Milestone_3_Minggu_10.pdf) (6 halaman)
+- [Minggu 10 - Analisis distribusi, rekayasa dan seleksi fitur](Milestone_3_Minggu_10.pdf) (7 halaman)
 
 ## Bukti hasil notebook
 
