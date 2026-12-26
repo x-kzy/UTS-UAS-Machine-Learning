@@ -1,0 +1,6 @@
+﻿Review,Temuan,Keputusan
+M1-M2,Baseline UTS direproduksi; GMM ditambah,Pertahankan K-Means dan kandidat UTS
+M3,"C_dasar_seleksi, 10 fitur efektif",Gunakan representasi terpilih pada kandidat tuning
+M4,OCSVM awal AP 0.1484,Uji nu dan gamma lebih luas
+M5,FN proxy 3; FP proxy 2006,Uji model dan aturan alarm pada validasi
+Validasi,Train/kalibrasi Februari; validasi Maret-Mei,Tidak acak; benchmark setelah pembekuan

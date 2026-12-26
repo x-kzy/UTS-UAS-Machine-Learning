@@ -1,0 +1,11 @@
+<IPython.core.display.HTML object>
+
+<IPython.core.display.HTML object>
+
+<IPython.core.display.HTML object>
+
+<IPython.core.display.HTML object>
+
+**Hasil:** 50,276 jendela valid; 25 fitur UTS dan 4 fitur tambahan. Label laporan tidak menjadi fitur.
+
+<IPython.core.display.HTML object>

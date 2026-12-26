@@ -1,0 +1,15 @@
+<IPython.core.display.HTML object>
+
+<IPython.core.display.HTML object>
+
+<IPython.core.display.HTML object>
+
+Analisis alternatif memakai prioritas beban alarm, jeda, AP dan F1 pada validasi. Fold tidak diulang untuk setiap kebijakan; hasil bukan pemilihan ulang model. Konfigurasi tetap M6_PCA_KMeans_01.
+
+<IPython.core.display.HTML object>
+
+<IPython.core.display.HTML object>
+
+Jumlah episode di luar laporan merupakan proxy beban pemeriksaan per hari kalender, termasuk hari dengan data tidak lengkap. Batas jeda memakai median interval yang terdeteksi; skenario mewajibkan seluruh interval validasi terdeteksi. Konfigurasi final tetap.
+
+<IPython.core.display.HTML object>

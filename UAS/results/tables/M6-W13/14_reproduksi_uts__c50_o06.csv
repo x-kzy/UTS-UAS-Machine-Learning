@@ -1,0 +1,4 @@
+﻿model,AP_val_historis,AP_val_run_baru,AP_benchmark_historis,AP_benchmark_run_baru,delta_val,delta_benchmark,selisih_FP,selisih_FN
+KMeans,0.2974,0.2974,0.8685,0.8685,-0.0000,-0.0000,0,0
+PCA_KMeans,0.2907,0.2907,0.8667,0.8667,-0.0000,-0.0000,0,0
+IsolationForest,0.1105,0.1105,0.4293,0.4293,0.0000,-0.0000,0,0

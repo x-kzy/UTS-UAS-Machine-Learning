@@ -1,0 +1,7 @@
+﻿Pemeriksaan,Status
+Urutan split & embargo,LULUS
+Label di luar fitur model,LULUS
+Model reload dan skor konsisten pada 200 jendela,LULUS
+Inferensi sensor mentah konsisten,LULUS
+Persistensi antarbatch dan reset gap,LULUS
+Konfigurasi final tidak berubah setelah benchmark,LULUS

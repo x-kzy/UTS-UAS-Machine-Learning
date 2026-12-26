@@ -1,0 +1,15 @@
+<IPython.core.display.HTML object>
+
+<IPython.core.display.HTML object>
+
+<IPython.core.display.HTML object>
+
+<IPython.core.display.HTML object>
+
+<IPython.core.display.HTML object>
+
+<IPython.core.display.HTML object>
+
+**Hasil:** 2,006 alarm luar laporan, 3 jendela laporan tanpa alarm, 2/2 interval terdeteksi.
+
+<IPython.core.display.HTML object>

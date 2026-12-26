@@ -1,0 +1,17 @@
+# M6-W13 - tables
+
+- [13_review_m1_m5](13_review_m1_m5__c46_o00.csv) (cell 46, output 0)
+- [13_tabel1_proses_tuning](13_tabel1_proses_tuning__c46_o02.csv) (cell 46, output 2)
+- [13_tabel2_hasil_terbaik](13_tabel2_hasil_terbaik__c46_o04.csv) (cell 46, output 4)
+- [13_tabel3_comparison_matrix](13_tabel3_comparison_matrix__c46_o06.csv) (cell 46, output 6)
+- [13_kebijakan_kandidat](13_kebijakan_kandidat__c46_o08.csv) (cell 46, output 8)
+- [13_stabilitas_fold](13_stabilitas_fold__c46_o10.csv) (cell 46, output 10)
+- [13_tabel4_justifikasi_final](13_tabel4_justifikasi_final__c46_o12.csv) (cell 46, output 12)
+- [13_kelebihan_keterbatasan](13_kelebihan_keterbatasan__c48_o00.csv) (cell 48, output 0)
+- [13_status_fit](13_status_fit__c48_o02.csv) (cell 48, output 2)
+- [13_sensitivitas_kriteria](13_sensitivitas_kriteria__c48_o04.csv) (cell 48, output 4)
+- [13_sensitivitas_beban_dan_jeda](13_sensitivitas_beban_dan_jeda__c48_o08.csv) (cell 48, output 8)
+- [14_benchmark_aturan_uts](14_benchmark_aturan_uts__c50_o00.csv) (cell 50, output 0)
+- [14_kejadian_final](14_kejadian_final__c50_o02.csv) (cell 50, output 2)
+- [14_hasil_final](14_hasil_final__c50_o04.csv) (cell 50, output 4)
+- [14_reproduksi_uts](14_reproduksi_uts__c50_o06.csv) (cell 50, output 6)

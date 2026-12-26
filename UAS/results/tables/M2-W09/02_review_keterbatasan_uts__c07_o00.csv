@@ -1,0 +1,7 @@
+﻿Aspek,Temuan UTS,Rencana perbaikan UAS,Section
+Ketepatan alarm,1.218 alarm luar laporan; 8 jendela laporan tanpa alarm.,"Uji ambang, persistensi dan segmen beban.","10-12, 14-15"
+Pilihan model,K-Means unggul AP validasi; Isolation Forest unggul F1 benchmark.,Tambah GMM dan One-Class SVM; bandingkan lima model.,"5-6, 9, 13"
+Manfaat fitur,"AP 22 fitur dasar 0,29749; 25 fitur lengkap 0,29745.","Tambah empat fitur, uji korelasi dan seleksi fitur.",7-8
+Parameter dan kestabilan,"UTS sudah menguji K=2-6, lima fold referensi dan ambang alarm.","Perluas grid parameter, uji variasi data dan optimasi alarm.","10-13, 15"
+Penjelasan skor,Profil cluster dan deviasi fitur belum mengukur pengaruh kelompok fitur.,Uji interpretasi global dan lokal.,15
+Batas data,Empat laporan pada satu APU; benchmark sudah dilihat.,Pertahankan evaluasi historis dan uji reproduksibilitas.,"4, 14-16"

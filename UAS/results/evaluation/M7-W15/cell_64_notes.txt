@@ -1,0 +1,5 @@
+<IPython.core.display.HTML object>
+
+**Kesimpulan UAS:** PCA + K-Means dipilih dari validasi, dengan 5 dimensi, ambang P99.9 dan persistensi 6 jendela. GMM dan One-Class SVM menjadi kandidat tambahan; rekayasa/seleksi fitur, tuning, evaluasi diagnostik dan interpretasi melengkapi eksperimen UTS. Seluruh M2-M7 dikerjakan dalam notebook; hasil model tidak harus meningkat pada semua metrik.
+
+<IPython.core.display.HTML object>

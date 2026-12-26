@@ -1,0 +1,6 @@
+﻿split,total,usable,reported_total,dropped_quality,reported_usable
+benchmark,26543,21915,629,4628,625
+calibration,2591,2093,0,498,0
+excluded,3,1,0,2,0
+train,5760,4982,0,778,0
+validation,26495,21286,366,5209,364

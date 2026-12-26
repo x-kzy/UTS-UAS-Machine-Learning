@@ -1,0 +1,5 @@
+<IPython.core.display.HTML object>
+
+OCSVM awal AP 0.1484; fitur berada pada batas kernel RBF yang dipengaruhi nu dan gamma. Hasil awal belum membuktikan model tidak sesuai; kedua parameter diuji sistematis di M6, tanpa mengganti kandidat diagnosis M5.
+
+<IPython.core.display.HTML object>

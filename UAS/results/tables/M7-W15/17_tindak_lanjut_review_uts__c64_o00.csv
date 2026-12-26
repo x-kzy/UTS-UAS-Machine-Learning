@@ -1,0 +1,7 @@
+﻿Milestone,Pengembangan dari UTS,Hasil eksperimen,Section
+M2 / W09,Tambah GMM,AP GMM 0.2976; K-Means 0.2974.,2-6
+M3 / W10,Empat fitur baru; seleksi fitur,"5 representasi diuji; C_dasar_seleksi, 10 fitur efektif.",7-8
+M4 / W11,Tambah One-Class SVM,AP awal OCSVM 0.1484; 5 kandidat.,9
+M5 / W12,Enam eksperimen diagnostik,"2,006 FP dan 3 FN proxy pada kandidat diagnosis; sensitivitas alarm diuji.",10-12
+M6 / W13,Tuning dan seleksi,"56 konfigurasi, 255 kebijakan, 51 pengujian referensi; AP 0.3008, F1 0.2700 pada validasi.",13-14
+M7 / W14-15,Interpretasi dan reproduksibilitas,Fitur paling berpengaruh: Tekanan; 6 uji reproduksibilitas lulus.,15-18

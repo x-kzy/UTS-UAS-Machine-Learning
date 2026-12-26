@@ -1,0 +1,7 @@
+﻿segment,kelompok,n,positives,AP,recall,F1,FN,FP,outside_alarm_rate
+mode_beban,Rendah,18844,364,0.2982,0.9918,0.2721,3,1928,0.1043
+mode_beban,Campuran,2437,0,,,,0,77,0.0316
+mode_beban,Tinggi,5,0,,,,0,1,0.2000
+bulan,2020-03,7586,0,,,,0,500,0.0659
+bulan,2020-04,6610,286,0.9256,0.9930,0.4871,2,596,0.0942
+bulan,2020-05,7090,78,0.1008,0.9872,0.1446,1,910,0.1298

@@ -1,0 +1,27 @@
+<IPython.core.display.HTML object>
+
+<IPython.core.display.HTML object>
+
+<IPython.core.display.HTML object>
+
+**Validasi:** AP 0.2974 → 0.3008 (+0.0033); F1 0.2604 → 0.2700. **Benchmark:** AP 0.8685 → 0.8659; F1 0.5016 → 0.4888. Peningkatan pada validasi tidak terjadi pada benchmark.
+
+<IPython.core.display.HTML object>
+
+<IPython.core.display.HTML object>
+
+**Benchmark:** alarm luar laporan berkurang 1,218 → 1,100 jendela (101.5 → 91.7 jam), tetapi jendela laporan tanpa alarm bertambah 8 → 67. FP/FN dihitung berdasarkan label laporan, bukan kondisi mesin yang telah diperiksa langsung oleh teknisi.
+
+<IPython.core.display.HTML object>
+
+<IPython.core.display.HTML object>
+
+**Aturan yang sama (P99/k=3):** F1 benchmark UAS 0.5177 dibanding UTS 0.5016; alarm luar laporan 1,133 dibanding 1,218. Aturan final UAS mengubah F1 menjadi 0.4888 dan jumlah laporan terdeteksi menjadi 1/2.
+
+<IPython.core.display.HTML object>
+
+<IPython.core.display.HTML object>
+
+**Kesimpulan perbandingan:** UAS menggunakan 5 dimensi model, sedangkan UTS menggunakan 22 dimensi. Pada benchmark, UTS mendeteksi 2/2 laporan dan UAS mendeteksi 1/2 laporan. UAS melewatkan F04. Pengembangan UAS mencakup metode dan pengujian yang lebih lengkap dibandingkan UTS, tetapi model final belum lebih baik pada seluruh metrik alarm. Pemilihan model tetap berdasarkan hasil validasi.
+
+<IPython.core.display.HTML object>

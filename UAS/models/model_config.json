@@ -1,0 +1,43 @@
+{
+  "source": "Notebook Sections 8, 13, 14, 18; saved displayed outputs and final report. Threshold rounded as displayed; exact threshold is written by notebook during rerun.",
+  "tag": "M6_PCA_KMeans_01",
+  "model": "PCA_KMeans",
+  "params": {
+    "n_clusters": 2,
+    "pca_variance": 0.9
+  },
+  "representation": "C_dasar_seleksi",
+  "input_features": 10,
+  "model_dimensions": 5,
+  "feature_names_from_report": [
+    "TP2__mean",
+    "TP3__mean",
+    "TP3__std",
+    "H1__mean",
+    "DV_pressure__mean",
+    "Oil_temperature__mean",
+    "Oil_temperature__std",
+    "Motor_current__mean",
+    "Motor_current__std",
+    "Pressure_switch__duty"
+  ],
+  "q": 0.999,
+  "persistence": 6,
+  "threshold_displayed": 136.677,
+  "validation": {
+    "AP": 0.3008,
+    "F1": 0.27
+  },
+  "benchmark": {
+    "AP": 0.8659,
+    "ROC_AUC": 0.9927,
+    "precision": 0.3366,
+    "recall": 0.8928,
+    "F1": 0.4888,
+    "FP_proxy": 1100,
+    "FN_proxy": 67,
+    "events_detected": 1,
+    "events_observed": 2
+  },
+  "serialized_model_in_package": false
+}

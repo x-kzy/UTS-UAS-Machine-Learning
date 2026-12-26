@@ -1,0 +1,13 @@
+<IPython.core.display.HTML object>
+
+<IPython.core.display.HTML object>
+
+AP referensi tidak tersedia karena tidak ada label positif. Learning curve menilai kestabilan, bukan bukti pasti underfitting/overfitting.
+
+<IPython.core.display.HTML object>
+
+<IPython.core.display.HTML object>
+
+<IPython.core.display.HTML object>
+
+<IPython.core.display.HTML object>

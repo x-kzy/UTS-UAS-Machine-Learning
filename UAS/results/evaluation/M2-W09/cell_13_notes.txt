@@ -1,0 +1,9 @@
+<IPython.core.display.HTML object>
+
+<IPython.core.display.HTML object>
+
+<IPython.core.display.HTML object>
+
+**Hasil:** 1,516,948 baris, 15 sensor, 0 nilai kosong; median interval train 10 detik.
+
+<IPython.core.display.HTML object>

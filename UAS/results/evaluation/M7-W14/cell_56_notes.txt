@@ -1,0 +1,21 @@
+<IPython.core.display.HTML object>
+
+<IPython.core.display.HTML object>
+
+<IPython.core.display.HTML object>
+
+<IPython.core.display.HTML object>
+
+<IPython.core.display.HTML object>
+
+<IPython.core.display.HTML object>
+
+<IPython.core.display.HTML object>
+
+<IPython.core.display.HTML object>
+
+<IPython.core.display.HTML object>
+
+**Temuan:** benchmark memiliki 67 FN dan 1100 FP proxy; cakupan terendah pada simulasi sensor 9.41%.
+
+<IPython.core.display.HTML object>

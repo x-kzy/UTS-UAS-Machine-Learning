@@ -1,0 +1,5 @@
+﻿jenis,ulangan,AP_mean,AP_SD,delta_AP_mean,F1_mean,F1_SD,coverage_mean,report_coverage_mean,alarm_agreement_mean,events_min
+Noise oli 10%,3,0.2975,0.0001,0.0001,0.2644,0.0000,1.0000,1.0000,1.0000,2
+Noise gabungan 10%,3,0.2975,0.0000,0.0000,0.2644,0.0001,1.0000,1.0000,1.0000,2
+Missing gabungan 5%,3,0.3007,0.0045,-0.0000,0.2918,0.0071,0.8188,0.8214,1.0000,2
+TP3 stuck 30 menit,3,0.2975,0.0000,0.0000,0.2644,0.0000,1.0000,1.0000,1.0000,2

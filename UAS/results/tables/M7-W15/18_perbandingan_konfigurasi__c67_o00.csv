@@ -1,0 +1,8 @@
+﻿Aspek,UTS,UAS
+Model,K-Means,PCA + K-Means
+Parameter,"{""n_clusters"": 3}","{""n_clusters"": 2, ""pca_variance"": 0.9}"
+Fitur input,25,10
+Dimensi model,22,5
+Kuantil kalibrasi,0.9900,0.9990
+Persistensi (jendela),3,6
+Jendela benchmark,21915,21915

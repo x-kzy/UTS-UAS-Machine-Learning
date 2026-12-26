@@ -1,0 +1,4 @@
+﻿model,AP_val_historis,AP_benchmark_historis,precision_benchmark,recall_benchmark,F1_benchmark,FP_benchmark,FN_benchmark,events_benchmark,delay_benchmark_min
+KMeans,0.2974,0.8685,0.3362,0.9872,0.5016,1218,8,2,5.0000
+PCA_KMeans,0.2907,0.8667,0.3342,0.9872,0.4994,1229,8,2,5.0000
+IsolationForest,0.1105,0.4293,0.4350,0.9856,0.6036,800,9,2,7.5000

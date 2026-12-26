@@ -1,0 +1,11 @@
+﻿fitur,Alarm luar laporan,Laporan + alarm,Laporan tanpa alarm,Luar laporan tanpa alarm
+TP2__mean,6.4150,7.4163,7.3235,-0.0016
+TP3__mean,-1.4677,-0.3422,-0.3772,0.1634
+TP3__std,-0.3532,-0.3430,0.0793,0.1966
+H1__mean,-7.2532,-7.2560,-7.2575,-0.0210
+DV_pressure__mean,34.3018,104.7858,102.4162,-0.2283
+Oil_temperature__mean,3.6400,5.2545,4.7583,0.8894
+Oil_temperature__std,-0.2249,-0.1041,0.1888,0.9326
+Motor_current__mean,3.3017,3.4849,3.5046,0.6373
+Motor_current__std,0.1050,0.1722,0.1681,0.0806
+Pressure_switch__duty,-6.4462,0.0000,0.0000,0.0000

@@ -1,0 +1,3 @@
+﻿event_id,start,end,expected,usable,reported_windows,decision_windows,coverage,detected,first_alarm,delay_min
+F01,2020-04-18 00:00:00,2020-04-18 23:59:00,288,286,286,285,0.9931,True,2020-04-18 00:05:00,5.0000
+F02,2020-05-29 23:30:00,2020-05-30 06:00:00,78,78,78,78,1.0000,True,2020-05-29 23:35:00,5.0000

@@ -1,0 +1,13 @@
+<IPython.core.display.HTML object>
+
+One-Class SVM menguji batas pola yang berbeda dari centroid dan kepadatan GMM.
+
+<IPython.core.display.HTML object>
+
+<IPython.core.display.HTML object>
+
+<IPython.core.display.HTML object>
+
+**Hasil M4:** AP OCSVM 0.1484; kandidat diagnosis KMeans (AP 0.2975).
+
+<IPython.core.display.HTML object>

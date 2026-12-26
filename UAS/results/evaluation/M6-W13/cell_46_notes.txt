@@ -1,0 +1,21 @@
+<IPython.core.display.HTML object>
+
+<IPython.core.display.HTML object>
+
+<IPython.core.display.HTML object>
+
+<IPython.core.display.HTML object>
+
+<IPython.core.display.HTML object>
+
+<IPython.core.display.HTML object>
+
+<IPython.core.display.HTML object>
+
+<IPython.core.display.HTML object>
+
+<IPython.core.display.HTML object>
+
+**Hasil M6:** 56 konfigurasi model, 255 kebijakan alarm, 51 pengujian referensi (3 fold per kandidat). PCA_KMeans dipilih (P99.9/k=6); AP validasi 0.3008, F1 0.2700.
+
+<IPython.core.display.HTML object>

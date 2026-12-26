@@ -1,0 +1,16 @@
+# M7-W14 - tables
+
+- [15_global_importance](15_global_importance__c52_o00.csv) (cell 52, output 0)
+- [15_konteks_kasus](15_konteks_kasus__c52_o04.csv) (cell 52, output 4)
+- [15_local_explanation](15_local_explanation__c52_o06.csv) (cell 52, output 6)
+- [15_blind_spots](15_blind_spots__c52_o10.csv) (cell 52, output 10)
+- [15_importance_individual](15_importance_individual__c54_o00.csv) (cell 54, output 0)
+- [15_error_model_final](15_error_model_final__c56_o00.csv) (cell 56, output 0)
+- [15_segmentasi_model_final](15_segmentasi_model_final__c56_o02.csv) (cell 56, output 2)
+- [15_robustness_final](15_robustness_final__c56_o06.csv) (cell 56, output 6)
+- [15_fold_model_final](15_fold_model_final__c56_o10.csv) (cell 56, output 10)
+- [15_sensitivitas_final](15_sensitivitas_final__c56_o14.csv) (cell 56, output 14)
+- [15_F04_diagnostik](15_F04_diagnostik__c58_o00.csv) (cell 58, output 0)
+- [15_F04_lokal_individual](15_F04_lokal_individual__c58_o04.csv) (cell 58, output 4)
+- [15_robustness_final_lanjutan](15_robustness_final_lanjutan__c58_o08.csv) (cell 58, output 8)
+- [15_sensitivitas_label_final_validasi](15_sensitivitas_label_final_validasi__c58_o10.csv) (cell 58, output 10)

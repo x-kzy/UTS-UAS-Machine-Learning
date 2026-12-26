@@ -1,0 +1,22 @@
+{
+  "seed": 42,
+  "cpu_threads": 2,
+  "dataset": "MetroPT-3 (UCI 791)",
+  "window": "5min",
+  "min_observations": 20,
+  "max_gap_seconds": 60,
+  "max_sensor_missing_fraction": 0.1,
+  "motor_load_ampere": 6.0,
+  "reference_start": "2020-02-01",
+  "fit_end": "2020-02-21",
+  "validation_start": "2020-03-01",
+  "benchmark_start": "2020-06-01",
+  "baseline_q": 0.99,
+  "baseline_persistence": 3,
+  "correlation_limit": 0.95,
+  "AP_tolerance": 0.01,
+  "model_grid_trials": 56,
+  "alarm_policies": 255,
+  "reference_fold_checks": 51,
+  "final_model_config": "../models/model_config.json"
+}

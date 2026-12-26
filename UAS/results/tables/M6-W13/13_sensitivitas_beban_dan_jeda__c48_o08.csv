@@ -1,0 +1,5 @@
+﻿skenario,hari_kalender,maks_episode_hari,maks_median_jeda_menit,n_eligible,tag_terbaik,q,persistence,F1,episode_per_hari,median_jeda_menit
+Beban baseline; jeda 30 menit,92,0.5435,30,83,M6_PCA_KMeans_01,0.9990,6,0.2700,0.2174,10.0000
+Beban 75% baseline; jeda 30 menit,92,0.4076,30,69,M6_PCA_KMeans_01,0.9990,6,0.2700,0.2174,10.0000
+Beban baseline; jeda 15 menit,92,0.5435,15,83,M6_PCA_KMeans_01,0.9990,6,0.2700,0.2174,10.0000
+Beban 50% baseline; jeda 15 menit,92,0.2717,15,44,M6_PCA_KMeans_01,0.9990,6,0.2700,0.2174,10.0000

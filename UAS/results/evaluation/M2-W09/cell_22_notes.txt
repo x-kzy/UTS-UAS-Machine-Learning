@@ -1,0 +1,5 @@
+<IPython.core.display.HTML object>
+
+AP tertinggi: GMM (0.2976); F1 tertinggi: IsolationForest (0.3962). Model menuju M3 adalah KMeans; aturan near-tie AP 0.01 memprioritaskan kompleksitas rendah. AP menilai urutan skor, sementara F1 bergantung pada threshold dan persistensi.
+
+<IPython.core.display.HTML object>

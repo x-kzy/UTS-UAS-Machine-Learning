@@ -1,0 +1,11 @@
+<IPython.core.display.HTML object>
+
+<IPython.core.display.HTML object>
+
+<IPython.core.display.HTML object>
+
+<IPython.core.display.HTML object>
+
+**Hasil:** P95/k=1 ke P99.5/k=6 mengubah recall 100.00% → 97.80%; alarm luar laporan 31.58% → 9.18%.
+
+<IPython.core.display.HTML object>

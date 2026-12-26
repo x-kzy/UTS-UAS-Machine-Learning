@@ -1,0 +1,9 @@
+<IPython.core.display.HTML object>
+
+<IPython.core.display.HTML object>
+
+<IPython.core.display.HTML object>
+
+**Hasil M2:** AP GMM 0.2976 vs K-Means 0.2974. Kandidat menuju M3: KMeans (AP 0.2974, toleransi AP 0,01).
+
+<IPython.core.display.HTML object>

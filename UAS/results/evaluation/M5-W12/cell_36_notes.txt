@@ -1,0 +1,11 @@
+<IPython.core.display.HTML object>
+
+<IPython.core.display.HTML object>
+
+<IPython.core.display.HTML object>
+
+<IPython.core.display.HTML object>
+
+AP terendah pada bulan dengan label positif: 2020-05 (0.1008, 78 jendela laporan). Pergeseran fitur, jumlah laporan, dan mode beban membantu memeriksa perbedaan; bukan bukti sebab mekanis.
+
+<IPython.core.display.HTML object>

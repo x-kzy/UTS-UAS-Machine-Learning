@@ -1,0 +1,11 @@
+Lingkungan tersimpan pada notebook Section 1 (bukan environment yang diperiksa ulang):
+Python 3.13.18
+numpy 2.4.6
+pandas 2.2.3
+scikit-learn 1.6.1
+matplotlib 3.10.0
+seaborn 0.13.2
+joblib 1.6.0
+seed 42
+cpu_threads 2
+Versi scipy/threadpoolctl/IPython diisi otomatis ketika Section 16 dijalankan; tidak ditampilkan dalam output tersimpan.

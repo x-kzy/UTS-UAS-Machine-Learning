@@ -1,0 +1,11 @@
+﻿,fitur_1,fitur_2,r,abs_r
+261,COMP__duty,MPG__duty,1.0000,1.0000
+77,TP3__std,Reservoirs__std,1.0000,1.0000
+54,TP3__mean,Reservoirs__mean,1.0000,1.0000
+271,DV_eletric__duty,MPG__duty,-1.0000,1.0000
+259,COMP__duty,DV_eletric__duty,-1.0000,1.0000
+13,TP2__mean,COMP__duty,-0.9979,0.9979
+16,TP2__mean,MPG__duty,-0.9979,0.9979
+14,TP2__mean,DV_eletric__duty,0.9979,0.9979
+28,TP2__std,H1__std,0.9968,0.9968
+135,DV_pressure__mean,DV_pressure__std,0.9892,0.9892

@@ -1,0 +1,7 @@
+﻿eksperimen,n_features,AP,delta_AP,F1,outside_alarm_rate,events_detected
+UTS,22,0.2974,0.0000,0.2604,0.0979,2
++ pressure_gap_std,23,0.2975,0.0000,0.2609,0.0979,2
++ motor_current_range,23,0.2975,0.0000,0.2604,0.0979,2
++ h1_tp2_gap_mean,23,0.2976,0.0001,0.2600,0.0981,2
++ comp_transition_rate,23,0.2974,-0.0000,0.2604,0.0979,2
+UTS + 4 fitur,26,0.2975,0.0001,0.2608,0.0980,2

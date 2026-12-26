@@ -1,0 +1,15 @@
+﻿Atribut,Nilai
+source,metropt+3+dataset.zip
+sha256,aab991a970e58210de853bb8078ce0e63abb4d9412fdc5c79792dae3d8e1721a
+raw_rows,1516948
+csv_columns,17
+sensor_count,15
+clean_rows,1516948
+invalid_timestamp,0
+duplicate_timestamp,0
+start,2020-02-01 00:00:00
+end,2020-09-01 03:59:50
+median_gap_seconds,10.0
+train_median_gap_seconds,10.0
+max_gap_seconds,172918.0
+invalid_digital,"{'COMP': 0, 'DV_eletric': 0, 'Towers': 0, 'MPG': 0, 'LPS': 0, 'Pressure_switch': 0, 'Oil_level': 0, 'Caudal_impulses': 0}"

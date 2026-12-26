@@ -1,0 +1,8 @@
+﻿Pertemuan,Fokus,Pekerjaan,Hasil yang diperiksa,Section
+9 / M2,Model tambahan,"Review UTS, tambah GMM, gunakan evaluasi yang sama.",Perbandingan empat model.,2-6
+10 / M3,Evaluasi fitur,Tambah empat fitur dan lakukan seleksi.,Lima representasi fitur.,7-8
+11 / M4,Model lanjutan,Uji One-Class SVM RBF dengan model lain.,Perbandingan lima model.,9
+12 / M5,Evaluasi diagnostik,"Uji kesalahan, segmen, threshold, kurva, learning curve, robustness.",Temuan untuk tuning.,10-12
+13 / M6,Tuning dan model final,Grid lima model; optimasi skor dan kebijakan alarm.,"Tabel tuning, seleksi, benchmark.",13-14
+14 / M7,Interpretasi model,Uji pengaruh fitur global/lokal dan kestabilan model final.,Penjelasan skor dan kesalahan.,15
+15 / M7,Finalisasi,"Uji reproduksibilitas, rangkum capaian, bandingkan UTS-UAS.","Model, grafik, tabel dan konfigurasi.",16-18

@@ -1,0 +1,5 @@
+<IPython.core.display.HTML object>
+
+Delta negatif menyempitkan interval, delta positif memperluasnya. Perubahan metrik mencerminkan ketidakpastian batas laporan, bukan perubahan kemampuan model.
+
+<IPython.core.display.HTML object>

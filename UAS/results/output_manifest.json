@@ -1,0 +1,1088 @@
+[
+  {
+    "cell_index": 1,
+    "output_index": 0,
+    "stage": "M2-W09",
+    "kind": "table",
+    "name": "00_alur_pengerjaan",
+    "path": "results/tables/M2-W09/00_alur_pengerjaan__c01_o00_t1.csv",
+    "html": "results/tables/M2-W09/00_alur_pengerjaan__c01_o00_t1.html",
+    "sha256": "badee88b11b2b8dc8cc948ed7aa01e15bcf0ecf8d2293419cf2c5f2171e20682"
+  },
+  {
+    "cell_index": 1,
+    "output_index": 0,
+    "stage": "M2-W09",
+    "kind": "table",
+    "name": "00_alur_pengerjaan",
+    "path": "results/tables/M2-W09/00_alur_pengerjaan__c01_o00_t2.csv",
+    "html": "results/tables/M2-W09/00_alur_pengerjaan__c01_o00_t2.html",
+    "sha256": "c46d1ae3e6a964679c6e9358ab99ccbfbd4829cb3d8342592acc0db495f4f634"
+  },
+  {
+    "cell_index": 3,
+    "output_index": 1,
+    "stage": "M2-W09",
+    "kind": "table",
+    "name": "01_environment",
+    "path": "results/tables/M2-W09/01_environment__c03_o01.csv",
+    "html": "results/tables/M2-W09/01_environment__c03_o01.html",
+    "sha256": "737daa0100f3d0d3e5292f0bac93e5e433de8314fe16cb14fe04e0b372bca515"
+  },
+  {
+    "cell_index": 5,
+    "output_index": 0,
+    "stage": "M2-W09",
+    "kind": "table",
+    "name": "02_riwayat_uts",
+    "path": "results/tables/M2-W09/02_riwayat_uts__c05_o00.csv",
+    "html": "results/tables/M2-W09/02_riwayat_uts__c05_o00.html",
+    "sha256": "ae9161f12dff59fc470ef1d72caf45ae29b744d6cb97ce8d00285e5f41040932"
+  },
+  {
+    "cell_index": 7,
+    "output_index": 0,
+    "stage": "M2-W09",
+    "kind": "table",
+    "name": "02_review_keterbatasan_uts",
+    "path": "results/tables/M2-W09/02_review_keterbatasan_uts__c07_o00.csv",
+    "html": "results/tables/M2-W09/02_review_keterbatasan_uts__c07_o00.html",
+    "sha256": "dac8fa774c7f42628ff37cb352096496d7870f95ca748a58c96adc3e70f7d414"
+  },
+  {
+    "cell_index": 9,
+    "output_index": 0,
+    "stage": "M2-W09",
+    "kind": "table",
+    "name": "02_rencana_pengembangan_uas",
+    "path": "results/tables/M2-W09/02_rencana_pengembangan_uas__c09_o00.csv",
+    "html": "results/tables/M2-W09/02_rencana_pengembangan_uas__c09_o00.html",
+    "sha256": "c503fbe072690093f6d47634cf45fcaf1b60a017252577d01860491f00bc1604"
+  },
+  {
+    "cell_index": 11,
+    "output_index": 0,
+    "stage": "M2-W09",
+    "kind": "table",
+    "name": "02_protokol",
+    "path": "results/tables/M2-W09/02_protokol__c11_o00.csv",
+    "html": "results/tables/M2-W09/02_protokol__c11_o00.html",
+    "sha256": "76bc517d9e20a3f3425d6226f7b415b27ef8a59cb27769cc190f7237aacd60bb"
+  },
+  {
+    "cell_index": 11,
+    "output_index": 2,
+    "stage": "M2-W09",
+    "kind": "table",
+    "name": "02_protokol_tampilan_alternatif",
+    "path": "results/tables/M2-W09/02_protokol_tampilan_alternatif__c11_o02.csv",
+    "html": "results/tables/M2-W09/02_protokol_tampilan_alternatif__c11_o02.html",
+    "sha256": "982ac48780c3a3910f91c43ac3f08838b890848075f0ed7b9bb6b60165aa575f"
+  },
+  {
+    "cell_index": 13,
+    "output_index": 0,
+    "stage": "M2-W09",
+    "kind": "table",
+    "name": "03_audit_data",
+    "path": "results/tables/M2-W09/03_audit_data__c13_o00.csv",
+    "html": "results/tables/M2-W09/03_audit_data__c13_o00.html",
+    "sha256": "c9964c6cd89c3abc049492c70fd89ab5ef55ec4ef17a09afe3e700635735916e"
+  },
+  {
+    "cell_index": 13,
+    "output_index": 2,
+    "stage": "M2-W09",
+    "kind": "table",
+    "name": "03_kamus_sensor",
+    "path": "results/tables/M2-W09/03_kamus_sensor__c13_o02.csv",
+    "html": "results/tables/M2-W09/03_kamus_sensor__c13_o02.html",
+    "sha256": "a69a5f84d6228aa6c9d8fb09367f38c1b70c81adf81e9cdaa95a86c03d646b0a"
+  },
+  {
+    "cell_index": 13,
+    "output_index": 4,
+    "stage": "M2-W09",
+    "kind": "table",
+    "name": "03_contoh_raw",
+    "path": "results/tables/M2-W09/03_contoh_raw__c13_o04.csv",
+    "html": "results/tables/M2-W09/03_contoh_raw__c13_o04.html",
+    "sha256": "7cb17af7ed4ea4517048edf2e94c9f6d586df68bf9ebc590ba3195fefa4462f3"
+  },
+  {
+    "cell_index": 16,
+    "output_index": 0,
+    "stage": "M2-W09",
+    "kind": "table",
+    "name": "04_interval_laporan",
+    "path": "results/tables/M2-W09/04_interval_laporan__c16_o00.csv",
+    "html": "results/tables/M2-W09/04_interval_laporan__c16_o00.html",
+    "sha256": "0fd8358733246332fff40231d3e5c32f4b515f387d5e41e264e778d78a9f0389"
+  },
+  {
+    "cell_index": 16,
+    "output_index": 2,
+    "stage": "M2-W09",
+    "kind": "table",
+    "name": "04_ringkasan_window",
+    "path": "results/tables/M2-W09/04_ringkasan_window__c16_o02.csv",
+    "html": "results/tables/M2-W09/04_ringkasan_window__c16_o02.html",
+    "sha256": "07c31c7e70426110aa21947187337e1e5ba304613f5e5acda01017a3521dd1a8"
+  },
+  {
+    "cell_index": 16,
+    "output_index": 4,
+    "stage": "M2-W09",
+    "kind": "table",
+    "name": "04_alasan_eksklusi",
+    "path": "results/tables/M2-W09/04_alasan_eksklusi__c16_o04.csv",
+    "html": "results/tables/M2-W09/04_alasan_eksklusi__c16_o04.html",
+    "sha256": "6e590fc1dd209eb58fb07558b6bfd66b4b4be829921621036f89a2f4617ba066"
+  },
+  {
+    "cell_index": 16,
+    "output_index": 6,
+    "stage": "M2-W09",
+    "kind": "figure",
+    "name": "04_rancangan_temporal",
+    "path": "results/figures/M2-W09/04_rancangan_temporal__c16_o06.png",
+    "sha256": "986b27772352986b67fc15d29bb089ddf145466bba5e201ea4465d2f9c76ce5b"
+  },
+  {
+    "cell_index": 18,
+    "output_index": 0,
+    "stage": "M2-W09",
+    "kind": "table",
+    "name": "05_kalibrasi_baseline",
+    "path": "results/tables/M2-W09/05_kalibrasi_baseline__c18_o00.csv",
+    "html": "results/tables/M2-W09/05_kalibrasi_baseline__c18_o00.html",
+    "sha256": "941ef55b7d343c3bfccf459416f4a237b196dd81f72523f7bb7a167963eb239a"
+  },
+  {
+    "cell_index": 18,
+    "output_index": 2,
+    "stage": "M2-W09",
+    "kind": "table",
+    "name": "05_contoh_prediksi",
+    "path": "results/tables/M2-W09/05_contoh_prediksi__c18_o02.csv",
+    "html": "results/tables/M2-W09/05_contoh_prediksi__c18_o02.html",
+    "sha256": "e3f3791ccdabd773236fcf100003f59df86e3b2cd41259beb82da6f9e070abce"
+  },
+  {
+    "cell_index": 20,
+    "output_index": 0,
+    "stage": "M2-W09",
+    "kind": "table",
+    "name": "06_konfigurasi_model_awal",
+    "path": "results/tables/M2-W09/06_konfigurasi_model_awal__c20_o00.csv",
+    "html": "results/tables/M2-W09/06_konfigurasi_model_awal__c20_o00.html",
+    "sha256": "a1f03924f04df99ed0726edc8cf823b80804eb43593c76c3435680d7b0354895"
+  },
+  {
+    "cell_index": 20,
+    "output_index": 2,
+    "stage": "M2-W09",
+    "kind": "table",
+    "name": "06_perbandingan_m2",
+    "path": "results/tables/M2-W09/06_perbandingan_m2__c20_o02.csv",
+    "html": "results/tables/M2-W09/06_perbandingan_m2__c20_o02.html",
+    "sha256": "9179a9010d18a5f9e22ab55458a36cd04ac534faa162ec41fcc3605913a88a67"
+  },
+  {
+    "cell_index": 20,
+    "output_index": 4,
+    "stage": "M2-W09",
+    "kind": "figure",
+    "name": "06_model_awal",
+    "path": "results/figures/M2-W09/06_model_awal__c20_o04.png",
+    "sha256": "cbdc0534d3897f4e6013073954674f1afa171faecdc0fbea1805527ef21d8f9b"
+  },
+  {
+    "cell_index": 22,
+    "output_index": 0,
+    "stage": "M2-W09",
+    "kind": "table",
+    "name": "06_analisis_kandidat",
+    "path": "results/tables/M2-W09/06_analisis_kandidat__c22_o00.csv",
+    "html": "results/tables/M2-W09/06_analisis_kandidat__c22_o00.html",
+    "sha256": "77887e52ae2361e8d270f4a3b81c508a5395ecc740b8112fe6c1f947a9408aaf"
+  },
+  {
+    "cell_index": 24,
+    "output_index": 0,
+    "stage": "M3-W10",
+    "kind": "table",
+    "name": "07_statistik_analog",
+    "path": "results/tables/M3-W10/07_statistik_analog__c24_o00.csv",
+    "html": "results/tables/M3-W10/07_statistik_analog__c24_o00.html",
+    "sha256": "51b9e204d20489a046a06bcb33c12d1800aad1b0b21e7efae440f6ec97adc1f2"
+  },
+  {
+    "cell_index": 24,
+    "output_index": 2,
+    "stage": "M3-W10",
+    "kind": "table",
+    "name": "07_statistik_digital",
+    "path": "results/tables/M3-W10/07_statistik_digital__c24_o02.csv",
+    "html": "results/tables/M3-W10/07_statistik_digital__c24_o02.html",
+    "sha256": "fb217ef95e375c20ab50e708e10446ab4c8cc5be539c41c1b47d42472c9f7d5f"
+  },
+  {
+    "cell_index": 24,
+    "output_index": 4,
+    "stage": "M3-W10",
+    "kind": "figure",
+    "name": "07_distribusi_analog",
+    "path": "results/figures/M3-W10/07_distribusi_analog__c24_o04.png",
+    "sha256": "efe20ee85b6d1a3da2aa0cbca4c7e37cb6d37300d03be432418e5ade24e56790"
+  },
+  {
+    "cell_index": 24,
+    "output_index": 6,
+    "stage": "M3-W10",
+    "kind": "figure",
+    "name": "07_boxplot_digital",
+    "path": "results/figures/M3-W10/07_boxplot_digital__c24_o06.png",
+    "sha256": "cc30532a42f9ee6cd916ba5dec856abb969e77f25d83d325676d97e46fb2971e"
+  },
+  {
+    "cell_index": 24,
+    "output_index": 8,
+    "stage": "M3-W10",
+    "kind": "figure",
+    "name": "07_korelasi",
+    "path": "results/figures/M3-W10/07_korelasi__c24_o08.png",
+    "sha256": "84593d98b4bd3a479484381cd4f53b6343210b4b9111db770d7b633f6d424326"
+  },
+  {
+    "cell_index": 24,
+    "output_index": 10,
+    "stage": "M3-W10",
+    "kind": "table",
+    "name": "07_korelasi_tertinggi",
+    "path": "results/tables/M3-W10/07_korelasi_tertinggi__c24_o10.csv",
+    "html": "results/tables/M3-W10/07_korelasi_tertinggi__c24_o10.html",
+    "sha256": "62e0904b507fa670fe5b06f0073acf723947de39049d2fe9d1f74a75a1447764"
+  },
+  {
+    "cell_index": 26,
+    "output_index": 0,
+    "stage": "M3-W10",
+    "kind": "table",
+    "name": "08_fitur_dibuang",
+    "path": "results/tables/M3-W10/08_fitur_dibuang__c26_o00.csv",
+    "html": "results/tables/M3-W10/08_fitur_dibuang__c26_o00.html",
+    "sha256": "b07305dce863c52967fcb5964e179878b099ef465164673ae2ec6415d7f1bff4"
+  },
+  {
+    "cell_index": 26,
+    "output_index": 2,
+    "stage": "M3-W10",
+    "kind": "table",
+    "name": "08_eksperimen_fitur",
+    "path": "results/tables/M3-W10/08_eksperimen_fitur__c26_o02.csv",
+    "html": "results/tables/M3-W10/08_eksperimen_fitur__c26_o02.html",
+    "sha256": "ec0040f66fc471ea6c1198059753c7f9221e3ef8d71b1da0b85d471c3938444c"
+  },
+  {
+    "cell_index": 26,
+    "output_index": 4,
+    "stage": "M3-W10",
+    "kind": "figure",
+    "name": "08_ablation_fitur",
+    "path": "results/figures/M3-W10/08_ablation_fitur__c26_o04.png",
+    "sha256": "433ba09e177f8c205ea94656672d2cd4cb412bbdb1e6dfdb649ccc2b547f1480"
+  },
+  {
+    "cell_index": 28,
+    "output_index": 0,
+    "stage": "M3-W10",
+    "kind": "table",
+    "name": "08_ablation_individual",
+    "path": "results/tables/M3-W10/08_ablation_individual__c28_o00.csv",
+    "html": "results/tables/M3-W10/08_ablation_individual__c28_o00.html",
+    "sha256": "fafb0cc27b3b68df6700b8e8a63d611c80542233cbd3436b36d6423f6730e173"
+  },
+  {
+    "cell_index": 28,
+    "output_index": 2,
+    "stage": "M3-W10",
+    "kind": "figure",
+    "name": "08_ablation_individual",
+    "path": "results/figures/M3-W10/08_ablation_individual__c28_o02.png",
+    "sha256": "29fd678a9d6690da4e6ab93ab6b7f4d031365ad523173af5f7b20533a6202319"
+  },
+  {
+    "cell_index": 28,
+    "output_index": 4,
+    "stage": "M3-W10",
+    "kind": "table",
+    "name": "08_sensitivitas_korelasi",
+    "path": "results/tables/M3-W10/08_sensitivitas_korelasi__c28_o04.csv",
+    "html": "results/tables/M3-W10/08_sensitivitas_korelasi__c28_o04.html",
+    "sha256": "d8324c175837d98bd2e109c5a2cbc9558f05814a7daa554c9b8f3b10dd3ff02d"
+  },
+  {
+    "cell_index": 28,
+    "output_index": 6,
+    "stage": "M3-W10",
+    "kind": "table",
+    "name": "08_konsistensi_fitur_bulanan",
+    "path": "results/tables/M3-W10/08_konsistensi_fitur_bulanan__c28_o06.csv",
+    "html": "results/tables/M3-W10/08_konsistensi_fitur_bulanan__c28_o06.html",
+    "sha256": "852a70fb47290929b2b3ca068f4981332c7a4163b3f155c27ff730b4b28bf466"
+  },
+  {
+    "cell_index": 30,
+    "output_index": 0,
+    "stage": "M4-W11",
+    "kind": "table",
+    "name": "09_diagnosis_model_sebelumnya",
+    "path": "results/tables/M4-W11/09_diagnosis_model_sebelumnya__c30_o00.csv",
+    "html": "results/tables/M4-W11/09_diagnosis_model_sebelumnya__c30_o00.html",
+    "sha256": "e3323c40068864809536e2ff608442e4cd2497eb14baa016b1ab296f4f2f1a00"
+  },
+  {
+    "cell_index": 30,
+    "output_index": 4,
+    "stage": "M4-W11",
+    "kind": "table",
+    "name": "09_perbandingan_m4",
+    "path": "results/tables/M4-W11/09_perbandingan_m4__c30_o04.csv",
+    "html": "results/tables/M4-W11/09_perbandingan_m4__c30_o04.html",
+    "sha256": "a26f4a3a5b147987947069c03a31bf4a55199995d923fab1b1a0ce746a05f18b"
+  },
+  {
+    "cell_index": 30,
+    "output_index": 6,
+    "stage": "M4-W11",
+    "kind": "figure",
+    "name": "09_perbandingan_lanjutan",
+    "path": "results/figures/M4-W11/09_perbandingan_lanjutan__c30_o06.png",
+    "sha256": "d345cd97c7b2d5f72b340ac98c18604043726e50ecbf15ca7c6fb3770097e510"
+  },
+  {
+    "cell_index": 32,
+    "output_index": 0,
+    "stage": "M4-W11",
+    "kind": "table",
+    "name": "09_konsistensi_model_bulanan",
+    "path": "results/tables/M4-W11/09_konsistensi_model_bulanan__c32_o00.csv",
+    "html": "results/tables/M4-W11/09_konsistensi_model_bulanan__c32_o00.html",
+    "sha256": "4d278d540423d2c51b242035917a61f51995dc7509bf1a0872ebee47bc349576"
+  },
+  {
+    "cell_index": 34,
+    "output_index": 0,
+    "stage": "M5-W12",
+    "kind": "table",
+    "name": "10_distribusi_error",
+    "path": "results/tables/M5-W12/10_distribusi_error__c34_o00.csv",
+    "html": "results/tables/M5-W12/10_distribusi_error__c34_o00.html",
+    "sha256": "fdeafde036f63cc2cd55e44da13a64d04bd45a37bcb543f893b42b239057a8ac"
+  },
+  {
+    "cell_index": 34,
+    "output_index": 2,
+    "stage": "M5-W12",
+    "kind": "table",
+    "name": "10_contoh_kasus",
+    "path": "results/tables/M5-W12/10_contoh_kasus__c34_o02.csv",
+    "html": "results/tables/M5-W12/10_contoh_kasus__c34_o02.html",
+    "sha256": "7aeed6c067efc5c3f14cf6f2646fd95a67c4a41d8c48e8fc62419acbe894e8c8"
+  },
+  {
+    "cell_index": 34,
+    "output_index": 4,
+    "stage": "M5-W12",
+    "kind": "figure",
+    "name": "10_error_distribusi",
+    "path": "results/figures/M5-W12/10_error_distribusi__c34_o04.png",
+    "sha256": "4c9f9940d818ab01289b86922309a17008a87bfe3e6e0d4d73fdf4eb58afa0bb"
+  },
+  {
+    "cell_index": 34,
+    "output_index": 6,
+    "stage": "M5-W12",
+    "kind": "table",
+    "name": "10_segmentasi",
+    "path": "results/tables/M5-W12/10_segmentasi__c34_o06.csv",
+    "html": "results/tables/M5-W12/10_segmentasi__c34_o06.html",
+    "sha256": "b96136c19066e664014e2fd691e800d5bfecc22e8181c3b790f520704ede51a1"
+  },
+  {
+    "cell_index": 34,
+    "output_index": 8,
+    "stage": "M5-W12",
+    "kind": "figure",
+    "name": "10_segmentasi",
+    "path": "results/figures/M5-W12/10_segmentasi__c34_o08.png",
+    "sha256": "7e835647b1489a7887579d8d3f5e1dd2fe46fa3a32e756083bf9818faa488414"
+  },
+  {
+    "cell_index": 34,
+    "output_index": 10,
+    "stage": "M5-W12",
+    "kind": "table",
+    "name": "10_laporan_validasi",
+    "path": "results/tables/M5-W12/10_laporan_validasi__c34_o10.csv",
+    "html": "results/tables/M5-W12/10_laporan_validasi__c34_o10.html",
+    "sha256": "8377005f201d1a20e972c5425a9d84b5b8ea66ba968de22d56ecfd6b72676cce"
+  },
+  {
+    "cell_index": 36,
+    "output_index": 0,
+    "stage": "M5-W12",
+    "kind": "table",
+    "name": "10_karakteristik_error",
+    "path": "results/tables/M5-W12/10_karakteristik_error__c36_o00.csv",
+    "html": "results/tables/M5-W12/10_karakteristik_error__c36_o00.html",
+    "sha256": "271c774c8fcbfbb9cdd2b501a5ac009b07ccfb06afe423efb16931d941c6412c"
+  },
+  {
+    "cell_index": 36,
+    "output_index": 2,
+    "stage": "M5-W12",
+    "kind": "figure",
+    "name": "10_karakteristik_error",
+    "path": "results/figures/M5-W12/10_karakteristik_error__c36_o02.png",
+    "sha256": "aa353a0619251bf3ce52eb4bb8be5cd16c43f26c2d37172f80f3c459ac4ae52c"
+  },
+  {
+    "cell_index": 36,
+    "output_index": 4,
+    "stage": "M5-W12",
+    "kind": "table",
+    "name": "10_pergeseran_median_bulanan",
+    "path": "results/tables/M5-W12/10_pergeseran_median_bulanan__c36_o04.csv",
+    "html": "results/tables/M5-W12/10_pergeseran_median_bulanan__c36_o04.html",
+    "sha256": "a535e09b649dc49eb60d2c1e39fa72bef2043200780a44cf702d3e26e634e5b8"
+  },
+  {
+    "cell_index": 36,
+    "output_index": 6,
+    "stage": "M5-W12",
+    "kind": "figure",
+    "name": "10_pergeseran_bulanan",
+    "path": "results/figures/M5-W12/10_pergeseran_bulanan__c36_o06.png",
+    "sha256": "2cb7725e01168f78ae4a571462a06b700e1eabf55ae9fcdb982677d2150430ad"
+  },
+  {
+    "cell_index": 38,
+    "output_index": 0,
+    "stage": "M5-W12",
+    "kind": "table",
+    "name": "11_sensitivitas",
+    "path": "results/tables/M5-W12/11_sensitivitas__c38_o00.csv",
+    "html": "results/tables/M5-W12/11_sensitivitas__c38_o00.html",
+    "sha256": "c1becebe65d61568392a00f3ccb7c963cbdde5e4ddb59d19eb4385168652b18c"
+  },
+  {
+    "cell_index": 38,
+    "output_index": 2,
+    "stage": "M5-W12",
+    "kind": "figure",
+    "name": "11_threshold",
+    "path": "results/figures/M5-W12/11_threshold__c38_o02.png",
+    "sha256": "9a5f2c4d987d77c787a59b8e917f4050e3c5580981e927ab3c2fb67ab025125a"
+  },
+  {
+    "cell_index": 38,
+    "output_index": 4,
+    "stage": "M5-W12",
+    "kind": "figure",
+    "name": "11_kurva_diagnostik",
+    "path": "results/figures/M5-W12/11_kurva_diagnostik__c38_o04.png",
+    "sha256": "39b33540fb4c6351f0dbf388f902538894d452e1d34b60214b42534c2f9e50a5"
+  },
+  {
+    "cell_index": 38,
+    "output_index": 6,
+    "stage": "M5-W12",
+    "kind": "figure",
+    "name": "11_skor_waktu",
+    "path": "results/figures/M5-W12/11_skor_waktu__c38_o06.png",
+    "sha256": "ab662aae34b3334b6383c22c3017d0224b2a51968eb5d2041f1951ef9d187fc7"
+  },
+  {
+    "cell_index": 40,
+    "output_index": 0,
+    "stage": "M5-W12",
+    "kind": "table",
+    "name": "11_sensitivitas_batas_laporan",
+    "path": "results/tables/M5-W12/11_sensitivitas_batas_laporan__c40_o00.csv",
+    "html": "results/tables/M5-W12/11_sensitivitas_batas_laporan__c40_o00.html",
+    "sha256": "9ec9a5cfea32d7f6f860b58ac3dc413d5dd0fc84c8c07d3ec6c1960a0426aafb"
+  },
+  {
+    "cell_index": 42,
+    "output_index": 0,
+    "stage": "M5-W12",
+    "kind": "table",
+    "name": "12_learning_curve",
+    "path": "results/tables/M5-W12/12_learning_curve__c42_o00.csv",
+    "html": "results/tables/M5-W12/12_learning_curve__c42_o00.html",
+    "sha256": "fdd3899e74425da96dc318d64918fd24c9577d9ef1a59358c946309dc0f78210"
+  },
+  {
+    "cell_index": 42,
+    "output_index": 2,
+    "stage": "M5-W12",
+    "kind": "figure",
+    "name": "12_learning_curve",
+    "path": "results/figures/M5-W12/12_learning_curve__c42_o02.png",
+    "sha256": "3e84afb7ba8823353bd8c88064293d04e0d818e0d2d0e9c58bf100b455e0af5d"
+  },
+  {
+    "cell_index": 42,
+    "output_index": 6,
+    "stage": "M5-W12",
+    "kind": "table",
+    "name": "12_robustness",
+    "path": "results/tables/M5-W12/12_robustness__c42_o06.csv",
+    "html": "results/tables/M5-W12/12_robustness__c42_o06.html",
+    "sha256": "47f03b932781c969e019ea8d822ecfe5b6e386d4d92116e5624153c1e0e84e75"
+  },
+  {
+    "cell_index": 42,
+    "output_index": 8,
+    "stage": "M5-W12",
+    "kind": "figure",
+    "name": "12_robustness",
+    "path": "results/figures/M5-W12/12_robustness__c42_o08.png",
+    "sha256": "ee8539eebf34c95ace828d629618e1dc72f092d33691bb653b7f78915fce1092"
+  },
+  {
+    "cell_index": 42,
+    "output_index": 10,
+    "stage": "M5-W12",
+    "kind": "table",
+    "name": "12_temuan_diagnostik",
+    "path": "results/tables/M5-W12/12_temuan_diagnostik__c42_o10.csv",
+    "html": "results/tables/M5-W12/12_temuan_diagnostik__c42_o10.html",
+    "sha256": "eff5b2c7c6bcc4d8c64fef73fc46931adfd1704802d184f0f962ae13b695e57f"
+  },
+  {
+    "cell_index": 42,
+    "output_index": 12,
+    "stage": "M5-W12",
+    "kind": "table",
+    "name": "12_temuan_diagnostik_tampilan_alternatif",
+    "path": "results/tables/M5-W12/12_temuan_diagnostik_tampilan_alternatif__c42_o12.csv",
+    "html": "results/tables/M5-W12/12_temuan_diagnostik_tampilan_alternatif__c42_o12.html",
+    "sha256": "93d0fca4580f537e8e9b6ad56ec5e612125f78f70b36d0415cfb056846136592"
+  },
+  {
+    "cell_index": 44,
+    "output_index": 0,
+    "stage": "M5-W12",
+    "kind": "figure",
+    "name": "12_kestabilan_skor_referensi",
+    "path": "results/figures/M5-W12/12_kestabilan_skor_referensi__c44_o00.png",
+    "sha256": "bb2d7c2ae11ef237df0513879827be9b2e32de018d5d789a8c323adcf03d48dc"
+  },
+  {
+    "cell_index": 44,
+    "output_index": 2,
+    "stage": "M5-W12",
+    "kind": "table",
+    "name": "12_robustness_lanjutan_ringkas",
+    "path": "results/tables/M5-W12/12_robustness_lanjutan_ringkas__c44_o02.csv",
+    "html": "results/tables/M5-W12/12_robustness_lanjutan_ringkas__c44_o02.html",
+    "sha256": "679f6c7161fc20ef43d6f7334f1f812de5e91e22d781976a6f0229c51d2af5a7"
+  },
+  {
+    "cell_index": 46,
+    "output_index": 0,
+    "stage": "M6-W13",
+    "kind": "table",
+    "name": "13_review_m1_m5",
+    "path": "results/tables/M6-W13/13_review_m1_m5__c46_o00.csv",
+    "html": "results/tables/M6-W13/13_review_m1_m5__c46_o00.html",
+    "sha256": "a41308575ff53ee10de2547f03f0559393ff70d2ebac32a559882c69f60ef7bf"
+  },
+  {
+    "cell_index": 46,
+    "output_index": 2,
+    "stage": "M6-W13",
+    "kind": "table",
+    "name": "13_tabel1_proses_tuning",
+    "path": "results/tables/M6-W13/13_tabel1_proses_tuning__c46_o02.csv",
+    "html": "results/tables/M6-W13/13_tabel1_proses_tuning__c46_o02.html",
+    "sha256": "af7ceba3d4fdc36b29188f999916fcac8d4810db161068d91c348704b7519995"
+  },
+  {
+    "cell_index": 46,
+    "output_index": 4,
+    "stage": "M6-W13",
+    "kind": "table",
+    "name": "13_tabel2_hasil_terbaik",
+    "path": "results/tables/M6-W13/13_tabel2_hasil_terbaik__c46_o04.csv",
+    "html": "results/tables/M6-W13/13_tabel2_hasil_terbaik__c46_o04.html",
+    "sha256": "cfc2ec6463c23d330e23258d9dd460135da200b92c25b31ddbc890f21d7eec2e"
+  },
+  {
+    "cell_index": 46,
+    "output_index": 6,
+    "stage": "M6-W13",
+    "kind": "table",
+    "name": "13_tabel3_comparison_matrix",
+    "path": "results/tables/M6-W13/13_tabel3_comparison_matrix__c46_o06.csv",
+    "html": "results/tables/M6-W13/13_tabel3_comparison_matrix__c46_o06.html",
+    "sha256": "737b1a774a4f04b0b092d2f7fa7f9e468071ee89ff4f2115d0091319f7028895"
+  },
+  {
+    "cell_index": 46,
+    "output_index": 8,
+    "stage": "M6-W13",
+    "kind": "table",
+    "name": "13_kebijakan_kandidat",
+    "path": "results/tables/M6-W13/13_kebijakan_kandidat__c46_o08.csv",
+    "html": "results/tables/M6-W13/13_kebijakan_kandidat__c46_o08.html",
+    "sha256": "72e2a35a7f65c1427ae800227fbe6e1028babe099c42f6d6a5c7a4ee82244b38"
+  },
+  {
+    "cell_index": 46,
+    "output_index": 10,
+    "stage": "M6-W13",
+    "kind": "table",
+    "name": "13_stabilitas_fold",
+    "path": "results/tables/M6-W13/13_stabilitas_fold__c46_o10.csv",
+    "html": "results/tables/M6-W13/13_stabilitas_fold__c46_o10.html",
+    "sha256": "af017934cfdeccb99d6b6cde70e9a1057ba0667b4b57d071068ae829f75e6367"
+  },
+  {
+    "cell_index": 46,
+    "output_index": 12,
+    "stage": "M6-W13",
+    "kind": "table",
+    "name": "13_tabel4_justifikasi_final",
+    "path": "results/tables/M6-W13/13_tabel4_justifikasi_final__c46_o12.csv",
+    "html": "results/tables/M6-W13/13_tabel4_justifikasi_final__c46_o12.html",
+    "sha256": "a630767b294a1f01871395753d13908a7ec842518590c90f9228d6d7f268c5b5"
+  },
+  {
+    "cell_index": 46,
+    "output_index": 14,
+    "stage": "M6-W13",
+    "kind": "figure",
+    "name": "13_tuning_perbandingan",
+    "path": "results/figures/M6-W13/13_tuning_perbandingan__c46_o14.png",
+    "sha256": "5712febf2410ea5e45fb55e9b59775f2d0303cb013e30ef8b874aa2c4885021b"
+  },
+  {
+    "cell_index": 46,
+    "output_index": 16,
+    "stage": "M6-W13",
+    "kind": "figure",
+    "name": "13_pemilihan_alarm",
+    "path": "results/figures/M6-W13/13_pemilihan_alarm__c46_o16.png",
+    "sha256": "3be6d95fb91b94cb9a7b709b2d01a2a1dd8e5e77cc405061bf877c46e99cbc95"
+  },
+  {
+    "cell_index": 48,
+    "output_index": 0,
+    "stage": "M6-W13",
+    "kind": "table",
+    "name": "13_kelebihan_keterbatasan",
+    "path": "results/tables/M6-W13/13_kelebihan_keterbatasan__c48_o00.csv",
+    "html": "results/tables/M6-W13/13_kelebihan_keterbatasan__c48_o00.html",
+    "sha256": "562788783a0e448cbfadcbe5f73b504a3de2c5f19ebf8e3ca964c304a13e2b41"
+  },
+  {
+    "cell_index": 48,
+    "output_index": 2,
+    "stage": "M6-W13",
+    "kind": "table",
+    "name": "13_status_fit",
+    "path": "results/tables/M6-W13/13_status_fit__c48_o02.csv",
+    "html": "results/tables/M6-W13/13_status_fit__c48_o02.html",
+    "sha256": "32a21d67f052fce7fd2dbbc6555a2a6f0b12abffd0ea4f9a2c6c4237e2461616"
+  },
+  {
+    "cell_index": 48,
+    "output_index": 4,
+    "stage": "M6-W13",
+    "kind": "table",
+    "name": "13_sensitivitas_kriteria",
+    "path": "results/tables/M6-W13/13_sensitivitas_kriteria__c48_o04.csv",
+    "html": "results/tables/M6-W13/13_sensitivitas_kriteria__c48_o04.html",
+    "sha256": "8975902d2edb30e1042621c169ed48b6d59ac653d963eeb3d6a4de768d3178d9"
+  },
+  {
+    "cell_index": 48,
+    "output_index": 8,
+    "stage": "M6-W13",
+    "kind": "table",
+    "name": "13_sensitivitas_beban_dan_jeda",
+    "path": "results/tables/M6-W13/13_sensitivitas_beban_dan_jeda__c48_o08.csv",
+    "html": "results/tables/M6-W13/13_sensitivitas_beban_dan_jeda__c48_o08.html",
+    "sha256": "0a3ad76b5e626254cd89d4367740163c5cd103a163d07bad93f322615e2593db"
+  },
+  {
+    "cell_index": 50,
+    "output_index": 0,
+    "stage": "M6-W13",
+    "kind": "table",
+    "name": "14_benchmark_aturan_uts",
+    "path": "results/tables/M6-W13/14_benchmark_aturan_uts__c50_o00.csv",
+    "html": "results/tables/M6-W13/14_benchmark_aturan_uts__c50_o00.html",
+    "sha256": "e6da27175cd54969e130de5ed52ec8f5c46d3afe420382a0bfc1247120c50396"
+  },
+  {
+    "cell_index": 50,
+    "output_index": 2,
+    "stage": "M6-W13",
+    "kind": "table",
+    "name": "14_kejadian_final",
+    "path": "results/tables/M6-W13/14_kejadian_final__c50_o02.csv",
+    "html": "results/tables/M6-W13/14_kejadian_final__c50_o02.html",
+    "sha256": "a7009e944279c8d83db82a31ce93bdb213c390cd032ddd7d9f138ca79e74fd91"
+  },
+  {
+    "cell_index": 50,
+    "output_index": 4,
+    "stage": "M6-W13",
+    "kind": "table",
+    "name": "14_hasil_final",
+    "path": "results/tables/M6-W13/14_hasil_final__c50_o04.csv",
+    "html": "results/tables/M6-W13/14_hasil_final__c50_o04.html",
+    "sha256": "eb830b8ba98c9f5663ed7eab518fc0ba29520627af497bdc61e1e1f4b7d7bf91"
+  },
+  {
+    "cell_index": 50,
+    "output_index": 6,
+    "stage": "M6-W13",
+    "kind": "table",
+    "name": "14_reproduksi_uts",
+    "path": "results/tables/M6-W13/14_reproduksi_uts__c50_o06.csv",
+    "html": "results/tables/M6-W13/14_reproduksi_uts__c50_o06.html",
+    "sha256": "2a6df3b8f6c643df31ff3cbbcb581a12185dcf0a3e1cbc6bd090155edcc32cdd"
+  },
+  {
+    "cell_index": 50,
+    "output_index": 10,
+    "stage": "M6-W13",
+    "kind": "figure",
+    "name": "14_benchmark_evaluasi",
+    "path": "results/figures/M6-W13/14_benchmark_evaluasi__c50_o10.png",
+    "sha256": "355bc444dd13ca590aac023b49b6b7959acd72bd38ba2cff7a6e67cb8b99f319"
+  },
+  {
+    "cell_index": 50,
+    "output_index": 12,
+    "stage": "M6-W13",
+    "kind": "figure",
+    "name": "14_timeline_benchmark",
+    "path": "results/figures/M6-W13/14_timeline_benchmark__c50_o12.png",
+    "sha256": "74863fc55c305d2b00b8fd6d697bcc071f3a11349bce2cbde2a81965bcc79ccf"
+  },
+  {
+    "cell_index": 50,
+    "output_index": 14,
+    "stage": "M6-W13",
+    "kind": "figure",
+    "name": "14_detail_kejadian",
+    "path": "results/figures/M6-W13/14_detail_kejadian__c50_o14.png",
+    "sha256": "ecb9ea46a8c29be86564ff2aa78f2cf245567e2ae474bec5ad1de66c8ad1a3b3"
+  },
+  {
+    "cell_index": 52,
+    "output_index": 0,
+    "stage": "M7-W14",
+    "kind": "table",
+    "name": "15_global_importance",
+    "path": "results/tables/M7-W14/15_global_importance__c52_o00.csv",
+    "html": "results/tables/M7-W14/15_global_importance__c52_o00.html",
+    "sha256": "ecadb0b3f1630bf5b562d9cfcfed8a3547182e0d1014deb1ed32de3dd4219969"
+  },
+  {
+    "cell_index": 52,
+    "output_index": 2,
+    "stage": "M7-W14",
+    "kind": "figure",
+    "name": "15_global_explanation",
+    "path": "results/figures/M7-W14/15_global_explanation__c52_o02.png",
+    "sha256": "ed80f13e5f4f797ae2e1a9c83d584f81d7b17436900d5d69b1df23fc973a397b"
+  },
+  {
+    "cell_index": 52,
+    "output_index": 4,
+    "stage": "M7-W14",
+    "kind": "table",
+    "name": "15_konteks_kasus",
+    "path": "results/tables/M7-W14/15_konteks_kasus__c52_o04.csv",
+    "html": "results/tables/M7-W14/15_konteks_kasus__c52_o04.html",
+    "sha256": "d7331fb2691267575a26cb9cd232d08da3683402f341d3d3cad0d7a131994700"
+  },
+  {
+    "cell_index": 52,
+    "output_index": 6,
+    "stage": "M7-W14",
+    "kind": "table",
+    "name": "15_local_explanation",
+    "path": "results/tables/M7-W14/15_local_explanation__c52_o06.csv",
+    "html": "results/tables/M7-W14/15_local_explanation__c52_o06.html",
+    "sha256": "c4ae5ddf4f0eda3b121db8ce78a52b1b4992d3caa62da10370d2b0ec3accd75b"
+  },
+  {
+    "cell_index": 52,
+    "output_index": 8,
+    "stage": "M7-W14",
+    "kind": "figure",
+    "name": "15_local_explanation",
+    "path": "results/figures/M7-W14/15_local_explanation__c52_o08.png",
+    "sha256": "bb7ac3b530f7cb670863bf2fe83d999f3637f0e5fd500ce1b7ee93ac30c16a0d"
+  },
+  {
+    "cell_index": 52,
+    "output_index": 10,
+    "stage": "M7-W14",
+    "kind": "table",
+    "name": "15_blind_spots",
+    "path": "results/tables/M7-W14/15_blind_spots__c52_o10.csv",
+    "html": "results/tables/M7-W14/15_blind_spots__c52_o10.html",
+    "sha256": "1e0080f5aef45c6687a485684350e85699f1fe921dff257fe95d071b261d7e94"
+  },
+  {
+    "cell_index": 54,
+    "output_index": 0,
+    "stage": "M7-W14",
+    "kind": "table",
+    "name": "15_importance_individual",
+    "path": "results/tables/M7-W14/15_importance_individual__c54_o00.csv",
+    "html": "results/tables/M7-W14/15_importance_individual__c54_o00.html",
+    "sha256": "9d426aac5b8afe875ebbec2e65ab6c41af837464a054f59bd56fdff63ba2737d"
+  },
+  {
+    "cell_index": 54,
+    "output_index": 2,
+    "stage": "M7-W14",
+    "kind": "figure",
+    "name": "15_global_individual",
+    "path": "results/figures/M7-W14/15_global_individual__c54_o02.png",
+    "sha256": "174fd0ca5b1e05331180a94c3b9b5d01aabc093c9ae9b8f3c61b3139562f579f"
+  },
+  {
+    "cell_index": 56,
+    "output_index": 0,
+    "stage": "M7-W14",
+    "kind": "table",
+    "name": "15_error_model_final",
+    "path": "results/tables/M7-W14/15_error_model_final__c56_o00.csv",
+    "html": "results/tables/M7-W14/15_error_model_final__c56_o00.html",
+    "sha256": "85fe448e1239a7b46d09c4ad73151d97cff0980ce3b4f88deb1fbfeaeb799ca5"
+  },
+  {
+    "cell_index": 56,
+    "output_index": 2,
+    "stage": "M7-W14",
+    "kind": "table",
+    "name": "15_segmentasi_model_final",
+    "path": "results/tables/M7-W14/15_segmentasi_model_final__c56_o02.csv",
+    "html": "results/tables/M7-W14/15_segmentasi_model_final__c56_o02.html",
+    "sha256": "eaeccf38141275994710838424420f34933340256c4a7bfe65f4f022577932ad"
+  },
+  {
+    "cell_index": 56,
+    "output_index": 4,
+    "stage": "M7-W14",
+    "kind": "figure",
+    "name": "15_error_segmentasi_final",
+    "path": "results/figures/M7-W14/15_error_segmentasi_final__c56_o04.png",
+    "sha256": "9df671577c772dca91678c4c5924337aff09c9752d5abd335ca748408aee76ad"
+  },
+  {
+    "cell_index": 56,
+    "output_index": 6,
+    "stage": "M7-W14",
+    "kind": "table",
+    "name": "15_robustness_final",
+    "path": "results/tables/M7-W14/15_robustness_final__c56_o06.csv",
+    "html": "results/tables/M7-W14/15_robustness_final__c56_o06.html",
+    "sha256": "a1daf04ad41242351c4f18138ac0114d311f771751bd64903373d619f472fa2f"
+  },
+  {
+    "cell_index": 56,
+    "output_index": 8,
+    "stage": "M7-W14",
+    "kind": "figure",
+    "name": "15_robustness_final",
+    "path": "results/figures/M7-W14/15_robustness_final__c56_o08.png",
+    "sha256": "0e926d5f6bffb4edf4bf1692dcfe3593b669147532016ebda2a23c9564b3829a"
+  },
+  {
+    "cell_index": 56,
+    "output_index": 10,
+    "stage": "M7-W14",
+    "kind": "table",
+    "name": "15_fold_model_final",
+    "path": "results/tables/M7-W14/15_fold_model_final__c56_o10.csv",
+    "html": "results/tables/M7-W14/15_fold_model_final__c56_o10.html",
+    "sha256": "20b466ab4d23c08235f39aac3b6738de9f52d5bb8dd48b0d2928522c09089481"
+  },
+  {
+    "cell_index": 56,
+    "output_index": 12,
+    "stage": "M7-W14",
+    "kind": "figure",
+    "name": "15_stabilitas_fold_final",
+    "path": "results/figures/M7-W14/15_stabilitas_fold_final__c56_o12.png",
+    "sha256": "2dbcf9c3444ce5b72b5c30c079699aff81a0306e54a2157bc9c09cdb574763f3"
+  },
+  {
+    "cell_index": 56,
+    "output_index": 14,
+    "stage": "M7-W14",
+    "kind": "table",
+    "name": "15_sensitivitas_final",
+    "path": "results/tables/M7-W14/15_sensitivitas_final__c56_o14.csv",
+    "html": "results/tables/M7-W14/15_sensitivitas_final__c56_o14.html",
+    "sha256": "e34a75be7f5c2d1fd7e30e7881d9eb8dd57db4a1d7fadda300a8ecfa015604f2"
+  },
+  {
+    "cell_index": 56,
+    "output_index": 16,
+    "stage": "M7-W14",
+    "kind": "figure",
+    "name": "15_threshold_final",
+    "path": "results/figures/M7-W14/15_threshold_final__c56_o16.png",
+    "sha256": "1df289c915853d6ad27bf932d75c593350ce4461604c9c081be9d65f6deb8404"
+  },
+  {
+    "cell_index": 58,
+    "output_index": 0,
+    "stage": "M7-W14",
+    "kind": "table",
+    "name": "15_F04_diagnostik",
+    "path": "results/tables/M7-W14/15_F04_diagnostik__c58_o00.csv",
+    "html": "results/tables/M7-W14/15_F04_diagnostik__c58_o00.html",
+    "sha256": "9d9047f2b258a6aa11444a1019f2b5e67374ac47f9c87ca49257f622ca2d99cf"
+  },
+  {
+    "cell_index": 58,
+    "output_index": 2,
+    "stage": "M7-W14",
+    "kind": "figure",
+    "name": "15_F04_persistensi",
+    "path": "results/figures/M7-W14/15_F04_persistensi__c58_o02.png",
+    "sha256": "c3a9d6757e21af2cfb7ed22a5bed6009c120a7cb5f81c55a7b617dcec0945a62"
+  },
+  {
+    "cell_index": 58,
+    "output_index": 4,
+    "stage": "M7-W14",
+    "kind": "table",
+    "name": "15_F04_lokal_individual",
+    "path": "results/tables/M7-W14/15_F04_lokal_individual__c58_o04.csv",
+    "html": "results/tables/M7-W14/15_F04_lokal_individual__c58_o04.html",
+    "sha256": "ad50f50e6869ded6f91c58ae39a5010fbae64162b6812be7b1382a7b7a1f91ac"
+  },
+  {
+    "cell_index": 58,
+    "output_index": 8,
+    "stage": "M7-W14",
+    "kind": "table",
+    "name": "15_robustness_final_lanjutan",
+    "path": "results/tables/M7-W14/15_robustness_final_lanjutan__c58_o08.csv",
+    "html": "results/tables/M7-W14/15_robustness_final_lanjutan__c58_o08.html",
+    "sha256": "b946f4b35a39b49a58ba4716a696e72502d3f534a23a3aad545743e47ccfccc2"
+  },
+  {
+    "cell_index": 58,
+    "output_index": 10,
+    "stage": "M7-W14",
+    "kind": "table",
+    "name": "15_sensitivitas_label_final_validasi",
+    "path": "results/tables/M7-W14/15_sensitivitas_label_final_validasi__c58_o10.csv",
+    "html": "results/tables/M7-W14/15_sensitivitas_label_final_validasi__c58_o10.html",
+    "sha256": "2262be72207bc6026246a755b4af2bff009d057d38571fe6b89a5b325e4fff1f"
+  },
+  {
+    "cell_index": 60,
+    "output_index": 0,
+    "stage": "M7-W15",
+    "kind": "table",
+    "name": "16_uji_reproduksibilitas",
+    "path": "results/tables/M7-W15/16_uji_reproduksibilitas__c60_o00.csv",
+    "html": "results/tables/M7-W15/16_uji_reproduksibilitas__c60_o00.html",
+    "sha256": "6a474189d31772c9d988e26198404ae35c137aac1019d278cbeecb13da22d547"
+  },
+  {
+    "cell_index": 62,
+    "output_index": 0,
+    "stage": "M7-W15",
+    "kind": "table",
+    "name": "16_uji_tambahan",
+    "path": "results/tables/M7-W15/16_uji_tambahan__c62_o00.csv",
+    "html": "results/tables/M7-W15/16_uji_tambahan__c62_o00.html",
+    "sha256": "27cff5abf3b4c717ba0457429b17149dfe3962051365e8feb30325197e5908a6"
+  },
+  {
+    "cell_index": 64,
+    "output_index": 0,
+    "stage": "M7-W15",
+    "kind": "table",
+    "name": "17_tindak_lanjut_review_uts",
+    "path": "results/tables/M7-W15/17_tindak_lanjut_review_uts__c64_o00.csv",
+    "html": "results/tables/M7-W15/17_tindak_lanjut_review_uts__c64_o00.html",
+    "sha256": "7ff3a1e58a5a5252847ff7f465089e255efc3443cfc28a57622d0c7be2e155b4"
+  },
+  {
+    "cell_index": 67,
+    "output_index": 0,
+    "stage": "M7-W15",
+    "kind": "table",
+    "name": "18_perbandingan_konfigurasi",
+    "path": "results/tables/M7-W15/18_perbandingan_konfigurasi__c67_o00.csv",
+    "html": "results/tables/M7-W15/18_perbandingan_konfigurasi__c67_o00.html",
+    "sha256": "d5983c50f62b6a2cd85c4a03416a32bdf0f3c0479e6172194146a9744703955c"
+  },
+  {
+    "cell_index": 67,
+    "output_index": 2,
+    "stage": "M7-W15",
+    "kind": "table",
+    "name": "18_ringkasan_metrik_uts_uas",
+    "path": "results/tables/M7-W15/18_ringkasan_metrik_uts_uas__c67_o02.csv",
+    "html": "results/tables/M7-W15/18_ringkasan_metrik_uts_uas__c67_o02.html",
+    "sha256": "cd3d154556c906804d88afbd24df9b0ed9dad811b9c3843323667aeeeb6928f4"
+  },
+  {
+    "cell_index": 67,
+    "output_index": 4,
+    "stage": "M7-W15",
+    "kind": "figure",
+    "name": "18_uts_uas_metrik",
+    "path": "results/figures/M7-W15/18_uts_uas_metrik__c67_o04.png",
+    "sha256": "f3bd7c72fc8c1e6510cd7b288de834a3b5c95561c87779c4e9914023841c540b"
+  },
+  {
+    "cell_index": 67,
+    "output_index": 8,
+    "stage": "M7-W15",
+    "kind": "figure",
+    "name": "18_uts_uas_beban_alarm",
+    "path": "results/figures/M7-W15/18_uts_uas_beban_alarm__c67_o08.png",
+    "sha256": "4683e297f153078a8de8f967bdcfdbe20523d0fcfccfc4e983b3063f64fbcfda"
+  },
+  {
+    "cell_index": 67,
+    "output_index": 12,
+    "stage": "M7-W15",
+    "kind": "figure",
+    "name": "18_pengaruh_model_dan_alarm",
+    "path": "results/figures/M7-W15/18_pengaruh_model_dan_alarm__c67_o12.png",
+    "sha256": "94b29c0ae8b428d6af99ffe35c912db03f50018848c31d95bd843ba33419abb2"
+  },
+  {
+    "cell_index": 67,
+    "output_index": 16,
+    "stage": "M7-W15",
+    "kind": "table",
+    "name": "18_perbandingan_interval",
+    "path": "results/tables/M7-W15/18_perbandingan_interval__c67_o16.csv",
+    "html": "results/tables/M7-W15/18_perbandingan_interval__c67_o16.html",
+    "sha256": "1caec6e8255826e4a0ab4ba0807549ade61794e8c92d4d0a43bd78a26d6abdb8"
+  }
+]

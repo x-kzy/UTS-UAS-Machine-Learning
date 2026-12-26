@@ -1,0 +1,28 @@
+﻿fitur,alasan,pasangan,r,representasi,unik_val
+TP2__std,korelasi tinggi,TP2__mean,0.9713,C,11425
+H1__std,korelasi tinggi,TP2__mean,0.9682,C,19988
+DV_pressure__std,korelasi tinggi,DV_pressure__mean,0.9892,C,10442
+Reservoirs__mean,korelasi tinggi,TP3__mean,1.0000,C,16590
+Reservoirs__std,korelasi tinggi,TP3__std,1.0000,C,20347
+COMP__duty,korelasi tinggi,TP2__mean,-0.9979,C,91
+DV_eletric__duty,korelasi tinggi,TP2__mean,0.9979,C,92
+Towers__duty,korelasi tinggi,TP2__mean,-0.9657,C,74
+MPG__duty,korelasi tinggi,TP2__mean,-0.9979,C,88
+LPS__duty,konstan,,,C,35
+Oil_level__duty,konstan,,,C,21
+Caudal_impulses__duty,konstan,,,C,14
+TP2__std,korelasi tinggi,TP2__mean,0.9713,D,11425
+H1__std,korelasi tinggi,TP2__mean,0.9682,D,19988
+DV_pressure__std,korelasi tinggi,DV_pressure__mean,0.9892,D,10442
+Reservoirs__mean,korelasi tinggi,TP3__mean,1.0000,D,16590
+Reservoirs__std,korelasi tinggi,TP3__std,1.0000,D,20347
+COMP__duty,korelasi tinggi,TP2__mean,-0.9979,D,91
+DV_eletric__duty,korelasi tinggi,TP2__mean,0.9979,D,92
+Towers__duty,korelasi tinggi,TP2__mean,-0.9657,D,74
+MPG__duty,korelasi tinggi,TP2__mean,-0.9979,D,88
+LPS__duty,konstan,,,D,35
+Oil_level__duty,konstan,,,D,21
+Caudal_impulses__duty,konstan,,,D,14
+oil_temperature_range,korelasi tinggi,Oil_temperature__std,0.9824,D,2813
+motor_current_range,korelasi tinggi,Motor_current__std,0.9623,D,3132
+h1_tp2_gap_mean,korelasi tinggi,TP2__mean,-0.9771,D,18881

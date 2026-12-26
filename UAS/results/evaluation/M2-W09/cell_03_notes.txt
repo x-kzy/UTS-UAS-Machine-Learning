@@ -1,0 +1,7 @@
+Memulai crawling dataset secara online...
+Progres pengambilan dataset: [██████████████████████████████] 100% (208.27 MB)          
+[BERHASIL] Dataset berhasil diambil secara online dalam 10.23 detik.
+
+
+
+<IPython.core.display.HTML object>

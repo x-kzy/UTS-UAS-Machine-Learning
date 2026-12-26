@@ -1,0 +1,4 @@
+﻿pengujian,jumlah,status
+"Alarm sintetis dengan gap, batch acak",200,LULUS
+Inferensi raw pada dua batch jendela lengkap,200,LULUS
+Pemeriksaan konvergensi GMM/OCSVM/K-Means; IF tidak iteratif,137,Status dicatat per fit

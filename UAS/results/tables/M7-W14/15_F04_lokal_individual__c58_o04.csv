@@ -1,0 +1,11 @@
+﻿,window_end,fitur,kelompok,nilai,median_train,original_score,score_drop
+5,2020-07-15 15:55:00,Oil_temperature__mean,Suhu oli,88.5133,57.1024,105.8301,90.6945
+3,2020-07-15 15:55:00,H1__mean,Tekanan,0.0001,8.7280,105.8301,13.8056
+0,2020-07-15 15:55:00,TP2__mean,Tekanan,9.1824,-0.0107,105.8301,9.6478
+1,2020-07-15 15:55:00,TP3__mean,Tekanan,8.8076,8.9530,105.8301,1.1067
+4,2020-07-15 15:55:00,DV_pressure__mean,Tekanan,-0.0078,-0.0183,105.8301,0.1995
+9,2020-07-15 15:55:00,Pressure_switch__duty,Status digital,1.0000,1.0000,105.8301,0.0000
+6,2020-07-15 15:55:00,Oil_temperature__std,Suhu oli,0.2815,0.2819,105.8301,-0.0009
+8,2020-07-15 15:55:00,Motor_current__std,Arus/beban motor,0.0475,0.0014,105.8301,-0.0299
+2,2020-07-15 15:55:00,TP3__std,Tekanan,0.0568,0.0874,105.8301,-0.4142
+7,2020-07-15 15:55:00,Motor_current__mean,Arus/beban motor,5.7522,0.0391,105.8301,-7.3012

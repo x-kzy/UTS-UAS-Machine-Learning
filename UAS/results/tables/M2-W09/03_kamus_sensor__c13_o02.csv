@@ -1,0 +1,16 @@
+﻿sensor,jenis,satuan,deskripsi,dtype,missing,missing_pct,unik_train
+TP2,Analog,bar,Tekanan pada kompresor,float64,0,0.0000,2052
+TP3,Analog,bar,Tekanan panel pneumatik,float64,0,0.0000,1172
+H1,Analog,bar,Tekanan pada cyclone separator,float64,0,0.0000,1222
+DV_pressure,Analog,bar,Tekanan katup discharge,float64,0,0.0000,176
+Reservoirs,Analog,bar,Tekanan reservoir,float64,0,0.0000,1170
+Oil_temperature,Analog,°C,Suhu oli,float64,0,0.0000,1113
+Motor_current,Analog,A,Arus motor,float64,0,0.0000,1008
+COMP,Digital,0/1,Status kompresor,float64,0,0.0000,2
+DV_eletric,Digital,0/1,Status katup discharge,float64,0,0.0000,2
+Towers,Digital,0/1,Status tower pengering,float64,0,0.0000,2
+MPG,Digital,0/1,Status katup startup,float64,0,0.0000,2
+LPS,Digital,0/1,Low pressure switch,float64,0,0.0000,2
+Pressure_switch,Digital,0/1,Pressure switch,float64,0,0.0000,2
+Oil_level,Digital,0/1,Status level oli,float64,0,0.0000,1
+Caudal_impulses,Digital,0/1,Pulsa aliran,float64,0,0.0000,1

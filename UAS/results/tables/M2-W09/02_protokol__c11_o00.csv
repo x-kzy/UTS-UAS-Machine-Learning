@@ -1,0 +1,5 @@
+﻿Bagian,Periode,Fungsi
+Train,1-20 Februari,"Imputasi, seleksi, skala, fit estimator"
+Kalibrasi,21-29 Februari,Kuantil skor; tidak refit
+Validasi,Maret-Mei,"Eksperimen fitur/model, diagnostik, tuning, seleksi"
+Benchmark,Juni-akhir dataset,Evaluasi ulang sekali setelah keputusan beku

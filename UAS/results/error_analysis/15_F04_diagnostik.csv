@@ -1,0 +1,4 @@
+﻿konfigurasi,expected,usable,missing,decision_windows,exceed,max_run,gap_resets,k,alarm,max_score_ratio
+UTS P99/k3,54,53,1,53,52,50,1,3,50,8.0616
+UAS P99/k3,54,53,1,53,51,34,1,3,47,1.3279
+UAS final,54,53,1,53,0,0,1,6,0,0.7743

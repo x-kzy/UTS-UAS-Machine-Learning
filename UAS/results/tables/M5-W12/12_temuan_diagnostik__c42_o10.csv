@@ -1,0 +1,6 @@
+﻿Area,Bukti,Implikasi M6
+Error,3 FN proxy; 2006 alarm luar laporan,"Uji model dan parameter, bukan hanya accuracy"
+Segmentasi,2020-05: alarm luar laporan 12.98%,Periksa beban alarm antarsegmen
+Threshold,F1 tertinggi pada eksplorasi awal 0.2699,Optimalkan ambang dan persistensi pada validasi
+Learning curve,AP 25%=0.2971; AP 100%=0.2975,"Train penuh, pantau kestabilan referensi"
+Robustness,Cakupan minimum 9.41%,Pisahkan perubahan skor dari kehilangan jendela

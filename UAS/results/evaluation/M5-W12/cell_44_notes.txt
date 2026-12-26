@@ -1,0 +1,7 @@
+<IPython.core.display.HTML object>
+
+<IPython.core.display.HTML object>
+
+Rata-rata dan SD berasal dari tiga pengulangan simulasi, bukan confidence interval. Cakupan dinilai bersama AP dan F1 agar jendela yang hilang tidak dianggap normal.
+
+<IPython.core.display.HTML object>

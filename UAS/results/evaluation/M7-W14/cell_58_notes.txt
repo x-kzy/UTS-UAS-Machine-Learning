@@ -1,0 +1,13 @@
+<IPython.core.display.HTML object>
+
+<IPython.core.display.HTML object>
+
+<IPython.core.display.HTML object>
+
+F04 pada UAS final: 0/53 keputusan melampaui ambang, run maksimum 0 dari k=6, dan 1 jendela tidak usable. Rasio skor dan run menunjukkan peran ambang serta persistensi; perubahan konfigurasi tidak dilakukan.
+
+<IPython.core.display.HTML object>
+
+<IPython.core.display.HTML object>
+
+<IPython.core.display.HTML object>

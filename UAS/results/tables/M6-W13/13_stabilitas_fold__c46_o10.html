@@ -1,0 +1,210 @@
+<!DOCTYPE html><meta charset="utf-8">
+<style type="text/css">
+#T_a510c th {
+  border: 1px solid #5c5f66;
+  padding: 8px 12px;
+  text-align: left;
+  vertical-align: top;
+  white-space: normal;
+}
+#T_a510c  td {
+  border: 1px solid #5c5f66;
+  padding: 8px 12px;
+  text-align: left;
+  vertical-align: top;
+  white-space: normal;
+}
+#T_a510c thead th {
+  background-color: #2b2d30;
+  color: #e6e6e6;
+  font-weight: 600;
+  text-align: center;
+  border-bottom: 2px solid #8c9099;
+  white-space: nowrap;
+}
+#T_a510c tbody th {
+  background-color: #232528;
+  color: #b8bcc4;
+  font-weight: 600;
+  text-align: center;
+}
+#T_a510c tbody tr:nth-child(odd) td {
+  background-color: #1f2023;
+  color: #d4d4d8;
+}
+#T_a510c tbody tr:nth-child(even) td {
+  background-color: #25262a;
+  color: #d4d4d8;
+}
+#T_a510c tbody tr:hover td {
+  background-color: #32343a;
+}
+</style>
+<table id="T_a510c" class="dataframe">
+  <thead>
+    <tr>
+      <th id="T_a510c_level0_col0" class="col_heading level0 col0" >tag</th>
+      <th id="T_a510c_level0_col1" class="col_heading level0 col1" >folds</th>
+      <th id="T_a510c_level0_col2" class="col_heading level0 col2" >mean_exceed</th>
+      <th id="T_a510c_level0_col3" class="col_heading level0 col3" >sd_exceed</th>
+      <th id="T_a510c_level0_col4" class="col_heading level0 col4" >mean_alarm</th>
+      <th id="T_a510c_level0_col5" class="col_heading level0 col5" >sd_alarm</th>
+      <th id="T_a510c_level0_col6" class="col_heading level0 col6" >all_converged</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td id="T_a510c_row0_col0" class="data row0 col0" >M2_GMM</td>
+      <td id="T_a510c_row0_col1" class="data row0 col1" >3</td>
+      <td id="T_a510c_row0_col2" class="data row0 col2" >0.0003</td>
+      <td id="T_a510c_row0_col3" class="data row0 col3" >0.0006</td>
+      <td id="T_a510c_row0_col4" class="data row0 col4" >0.0000</td>
+      <td id="T_a510c_row0_col5" class="data row0 col5" >0.0000</td>
+      <td id="T_a510c_row0_col6" class="data row0 col6" >True</td>
+    </tr>
+    <tr>
+      <td id="T_a510c_row1_col0" class="data row1 col0" >M2_IsolationForest</td>
+      <td id="T_a510c_row1_col1" class="data row1 col1" >3</td>
+      <td id="T_a510c_row1_col2" class="data row1 col2" >0.0070</td>
+      <td id="T_a510c_row1_col3" class="data row1 col3" >0.0052</td>
+      <td id="T_a510c_row1_col4" class="data row1 col4" >0.0000</td>
+      <td id="T_a510c_row1_col5" class="data row1 col5" >0.0000</td>
+      <td id="T_a510c_row1_col6" class="data row1 col6" >True</td>
+    </tr>
+    <tr>
+      <td id="T_a510c_row2_col0" class="data row2 col0" >M2_KMeans</td>
+      <td id="T_a510c_row2_col1" class="data row2 col1" >3</td>
+      <td id="T_a510c_row2_col2" class="data row2 col2" >0.0021</td>
+      <td id="T_a510c_row2_col3" class="data row2 col3" >0.0026</td>
+      <td id="T_a510c_row2_col4" class="data row2 col4" >0.0000</td>
+      <td id="T_a510c_row2_col5" class="data row2 col5" >0.0000</td>
+      <td id="T_a510c_row2_col6" class="data row2 col6" >True</td>
+    </tr>
+    <tr>
+      <td id="T_a510c_row3_col0" class="data row3 col0" >M2_PCA_KMeans</td>
+      <td id="T_a510c_row3_col1" class="data row3 col1" >3</td>
+      <td id="T_a510c_row3_col2" class="data row3 col2" >0.0011</td>
+      <td id="T_a510c_row3_col3" class="data row3 col3" >0.0010</td>
+      <td id="T_a510c_row3_col4" class="data row3 col4" >0.0000</td>
+      <td id="T_a510c_row3_col5" class="data row3 col5" >0.0000</td>
+      <td id="T_a510c_row3_col6" class="data row3 col6" >True</td>
+    </tr>
+    <tr>
+      <td id="T_a510c_row4_col0" class="data row4 col0" >M4_GMM</td>
+      <td id="T_a510c_row4_col1" class="data row4 col1" >3</td>
+      <td id="T_a510c_row4_col2" class="data row4 col2" >0.0007</td>
+      <td id="T_a510c_row4_col3" class="data row4 col3" >0.0012</td>
+      <td id="T_a510c_row4_col4" class="data row4 col4" >0.0000</td>
+      <td id="T_a510c_row4_col5" class="data row4 col5" >0.0000</td>
+      <td id="T_a510c_row4_col6" class="data row4 col6" >True</td>
+    </tr>
+    <tr>
+      <td id="T_a510c_row5_col0" class="data row5 col0" >M4_IsolationForest</td>
+      <td id="T_a510c_row5_col1" class="data row5 col1" >3</td>
+      <td id="T_a510c_row5_col2" class="data row5 col2" >0.0013</td>
+      <td id="T_a510c_row5_col3" class="data row5 col3" >0.0023</td>
+      <td id="T_a510c_row5_col4" class="data row5 col4" >0.0000</td>
+      <td id="T_a510c_row5_col5" class="data row5 col5" >0.0000</td>
+      <td id="T_a510c_row5_col6" class="data row5 col6" >True</td>
+    </tr>
+    <tr>
+      <td id="T_a510c_row6_col0" class="data row6 col0" >M4_KMeans</td>
+      <td id="T_a510c_row6_col1" class="data row6 col1" >3</td>
+      <td id="T_a510c_row6_col2" class="data row6 col2" >0.0020</td>
+      <td id="T_a510c_row6_col3" class="data row6 col3" >0.0035</td>
+      <td id="T_a510c_row6_col4" class="data row6 col4" >0.0000</td>
+      <td id="T_a510c_row6_col5" class="data row6 col5" >0.0000</td>
+      <td id="T_a510c_row6_col6" class="data row6 col6" >True</td>
+    </tr>
+    <tr>
+      <td id="T_a510c_row7_col0" class="data row7 col0" >M4_OCSVM</td>
+      <td id="T_a510c_row7_col1" class="data row7 col1" >3</td>
+      <td id="T_a510c_row7_col2" class="data row7 col2" >0.0071</td>
+      <td id="T_a510c_row7_col3" class="data row7 col3" >0.0078</td>
+      <td id="T_a510c_row7_col4" class="data row7 col4" >0.0000</td>
+      <td id="T_a510c_row7_col5" class="data row7 col5" >0.0000</td>
+      <td id="T_a510c_row7_col6" class="data row7 col6" >True</td>
+    </tr>
+    <tr>
+      <td id="T_a510c_row8_col0" class="data row8 col0" >M4_PCA_KMeans</td>
+      <td id="T_a510c_row8_col1" class="data row8 col1" >3</td>
+      <td id="T_a510c_row8_col2" class="data row8 col2" >0.0026</td>
+      <td id="T_a510c_row8_col3" class="data row8 col3" >0.0025</td>
+      <td id="T_a510c_row8_col4" class="data row8 col4" >0.0000</td>
+      <td id="T_a510c_row8_col5" class="data row8 col5" >0.0000</td>
+      <td id="T_a510c_row8_col6" class="data row8 col6" >True</td>
+    </tr>
+    <tr>
+      <td id="T_a510c_row9_col0" class="data row9 col0" >M6_GMM_02</td>
+      <td id="T_a510c_row9_col1" class="data row9 col1" >3</td>
+      <td id="T_a510c_row9_col2" class="data row9 col2" >0.0007</td>
+      <td id="T_a510c_row9_col3" class="data row9 col3" >0.0012</td>
+      <td id="T_a510c_row9_col4" class="data row9 col4" >0.0000</td>
+      <td id="T_a510c_row9_col5" class="data row9 col5" >0.0000</td>
+      <td id="T_a510c_row9_col6" class="data row9 col6" >True</td>
+    </tr>
+    <tr>
+      <td id="T_a510c_row10_col0" class="data row10 col0" >M6_GMM_03</td>
+      <td id="T_a510c_row10_col1" class="data row10 col1" >3</td>
+      <td id="T_a510c_row10_col2" class="data row10 col2" >0.0020</td>
+      <td id="T_a510c_row10_col3" class="data row10 col3" >0.0035</td>
+      <td id="T_a510c_row10_col4" class="data row10 col4" >0.0000</td>
+      <td id="T_a510c_row10_col5" class="data row10 col5" >0.0000</td>
+      <td id="T_a510c_row10_col6" class="data row10 col6" >True</td>
+    </tr>
+    <tr>
+      <td id="T_a510c_row11_col0" class="data row11 col0" >M6_IsolationForest_04</td>
+      <td id="T_a510c_row11_col1" class="data row11 col1" >3</td>
+      <td id="T_a510c_row11_col2" class="data row11 col2" >0.0101</td>
+      <td id="T_a510c_row11_col3" class="data row11 col3" >0.0061</td>
+      <td id="T_a510c_row11_col4" class="data row11 col4" >0.0000</td>
+      <td id="T_a510c_row11_col5" class="data row11 col5" >0.0000</td>
+      <td id="T_a510c_row11_col6" class="data row11 col6" >True</td>
+    </tr>
+    <tr>
+      <td id="T_a510c_row12_col0" class="data row12 col0" >M6_KMeans_02</td>
+      <td id="T_a510c_row12_col1" class="data row12 col1" >3</td>
+      <td id="T_a510c_row12_col2" class="data row12 col2" >0.0020</td>
+      <td id="T_a510c_row12_col3" class="data row12 col3" >0.0035</td>
+      <td id="T_a510c_row12_col4" class="data row12 col4" >0.0000</td>
+      <td id="T_a510c_row12_col5" class="data row12 col5" >0.0000</td>
+      <td id="T_a510c_row12_col6" class="data row12 col6" >True</td>
+    </tr>
+    <tr>
+      <td id="T_a510c_row13_col0" class="data row13 col0" >M6_KMeans_04</td>
+      <td id="T_a510c_row13_col1" class="data row13 col1" >3</td>
+      <td id="T_a510c_row13_col2" class="data row13 col2" >0.0020</td>
+      <td id="T_a510c_row13_col3" class="data row13 col3" >0.0035</td>
+      <td id="T_a510c_row13_col4" class="data row13 col4" >0.0000</td>
+      <td id="T_a510c_row13_col5" class="data row13 col5" >0.0000</td>
+      <td id="T_a510c_row13_col6" class="data row13 col6" >True</td>
+    </tr>
+    <tr>
+      <td id="T_a510c_row14_col0" class="data row14 col0" >M6_OCSVM_18</td>
+      <td id="T_a510c_row14_col1" class="data row14 col1" >3</td>
+      <td id="T_a510c_row14_col2" class="data row14 col2" >0.0013</td>
+      <td id="T_a510c_row14_col3" class="data row14 col3" >0.0023</td>
+      <td id="T_a510c_row14_col4" class="data row14 col4" >0.0000</td>
+      <td id="T_a510c_row14_col5" class="data row14 col5" >0.0000</td>
+      <td id="T_a510c_row14_col6" class="data row14 col6" >True</td>
+    </tr>
+    <tr>
+      <td id="T_a510c_row15_col0" class="data row15 col0" >M6_OCSVM_20</td>
+      <td id="T_a510c_row15_col1" class="data row15 col1" >3</td>
+      <td id="T_a510c_row15_col2" class="data row15 col2" >0.0007</td>
+      <td id="T_a510c_row15_col3" class="data row15 col3" >0.0012</td>
+      <td id="T_a510c_row15_col4" class="data row15 col4" >0.0000</td>
+      <td id="T_a510c_row15_col5" class="data row15 col5" >0.0000</td>
+      <td id="T_a510c_row15_col6" class="data row15 col6" >True</td>
+    </tr>
+    <tr>
+      <td id="T_a510c_row16_col0" class="data row16 col0" >M6_PCA_KMeans_01</td>
+      <td id="T_a510c_row16_col1" class="data row16 col1" >3</td>
+      <td id="T_a510c_row16_col2" class="data row16 col2" >0.0007</td>
+      <td id="T_a510c_row16_col3" class="data row16 col3" >0.0012</td>
+      <td id="T_a510c_row16_col4" class="data row16 col4" >0.0000</td>
+      <td id="T_a510c_row16_col5" class="data row16 col5" >0.0000</td>
+      <td id="T_a510c_row16_col6" class="data row16 col6" >True</td>
+    </tr>
+  </tbody>
+</table>

@@ -1,0 +1,6 @@
+﻿model,n_features,n_model_features,predict_seconds,converged,AP,ROC_AUC,precision,recall,F1,events_detected,events_observed,outside_alarm_rate,fit_seconds
+KMeans,10,10,0.0194,True,0.2975,0.9818,0.1525,0.9918,0.2644,2,2,0.0959,0.0896
+PCA_KMeans,10,6,0.0263,True,0.2970,0.9819,0.1495,0.9945,0.2600,2,2,0.0984,0.0755
+IsolationForest,10,10,0.2127,True,0.1660,0.9558,0.2490,0.9835,0.3973,2,2,0.0516,0.7734
+GMM,10,10,0.0269,True,0.2982,0.9819,0.1501,0.9945,0.2609,2,2,0.0979,0.1530
+OCSVM,10,10,0.3715,True,0.1484,0.9500,0.1478,0.9945,0.2574,2,2,0.0998,0.1102

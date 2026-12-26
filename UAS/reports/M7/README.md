@@ -1,0 +1,40 @@
+# Milestone 7
+- [Minggu 14 - Interpretasi global/lokal, evaluasi ulang dan diagnosis F04](Milestone_7_Minggu_14.pdf) (9 halaman)
+- [Minggu 15 - Reproduksibilitas, hasil akhir UTS-UAS dan kesimpulan](Milestone_7_Minggu_15.pdf) (10 halaman)
+
+## Bukti hasil notebook
+
+### Minggu 14 | Section 14-15C
+- [15_global_importance](../../results/tables/M7-W14/15_global_importance__c52_o00.csv) (cell 52, output 0)
+- [15_global_explanation](../../results/figures/M7-W14/15_global_explanation__c52_o02.png) (cell 52, output 2)
+- [15_konteks_kasus](../../results/tables/M7-W14/15_konteks_kasus__c52_o04.csv) (cell 52, output 4)
+- [15_local_explanation](../../results/tables/M7-W14/15_local_explanation__c52_o06.csv) (cell 52, output 6)
+- [15_local_explanation](../../results/figures/M7-W14/15_local_explanation__c52_o08.png) (cell 52, output 8)
+- [15_blind_spots](../../results/tables/M7-W14/15_blind_spots__c52_o10.csv) (cell 52, output 10)
+- [15_importance_individual](../../results/tables/M7-W14/15_importance_individual__c54_o00.csv) (cell 54, output 0)
+- [15_global_individual](../../results/figures/M7-W14/15_global_individual__c54_o02.png) (cell 54, output 2)
+- [15_error_model_final](../../results/tables/M7-W14/15_error_model_final__c56_o00.csv) (cell 56, output 0)
+- [15_segmentasi_model_final](../../results/tables/M7-W14/15_segmentasi_model_final__c56_o02.csv) (cell 56, output 2)
+- [15_error_segmentasi_final](../../results/figures/M7-W14/15_error_segmentasi_final__c56_o04.png) (cell 56, output 4)
+- [15_robustness_final](../../results/tables/M7-W14/15_robustness_final__c56_o06.csv) (cell 56, output 6)
+- [15_robustness_final](../../results/figures/M7-W14/15_robustness_final__c56_o08.png) (cell 56, output 8)
+- [15_fold_model_final](../../results/tables/M7-W14/15_fold_model_final__c56_o10.csv) (cell 56, output 10)
+- [15_stabilitas_fold_final](../../results/figures/M7-W14/15_stabilitas_fold_final__c56_o12.png) (cell 56, output 12)
+- [15_sensitivitas_final](../../results/tables/M7-W14/15_sensitivitas_final__c56_o14.csv) (cell 56, output 14)
+- [15_threshold_final](../../results/figures/M7-W14/15_threshold_final__c56_o16.png) (cell 56, output 16)
+- [15_F04_diagnostik](../../results/tables/M7-W14/15_F04_diagnostik__c58_o00.csv) (cell 58, output 0)
+- [15_F04_persistensi](../../results/figures/M7-W14/15_F04_persistensi__c58_o02.png) (cell 58, output 2)
+- [15_F04_lokal_individual](../../results/tables/M7-W14/15_F04_lokal_individual__c58_o04.csv) (cell 58, output 4)
+- [15_robustness_final_lanjutan](../../results/tables/M7-W14/15_robustness_final_lanjutan__c58_o08.csv) (cell 58, output 8)
+- [15_sensitivitas_label_final_validasi](../../results/tables/M7-W14/15_sensitivitas_label_final_validasi__c58_o10.csv) (cell 58, output 10)
+
+### Minggu 15 | Section 16-18
+- [16_uji_reproduksibilitas](../../results/tables/M7-W15/16_uji_reproduksibilitas__c60_o00.csv) (cell 60, output 0)
+- [16_uji_tambahan](../../results/tables/M7-W15/16_uji_tambahan__c62_o00.csv) (cell 62, output 0)
+- [17_tindak_lanjut_review_uts](../../results/tables/M7-W15/17_tindak_lanjut_review_uts__c64_o00.csv) (cell 64, output 0)
+- [18_perbandingan_konfigurasi](../../results/tables/M7-W15/18_perbandingan_konfigurasi__c67_o00.csv) (cell 67, output 0)
+- [18_ringkasan_metrik_uts_uas](../../results/tables/M7-W15/18_ringkasan_metrik_uts_uas__c67_o02.csv) (cell 67, output 2)
+- [18_uts_uas_metrik](../../results/figures/M7-W15/18_uts_uas_metrik__c67_o04.png) (cell 67, output 4)
+- [18_uts_uas_beban_alarm](../../results/figures/M7-W15/18_uts_uas_beban_alarm__c67_o08.png) (cell 67, output 8)
+- [18_pengaruh_model_dan_alarm](../../results/figures/M7-W15/18_pengaruh_model_dan_alarm__c67_o12.png) (cell 67, output 12)
+- [18_perbandingan_interval](../../results/tables/M7-W15/18_perbandingan_interval__c67_o16.csv) (cell 67, output 16)

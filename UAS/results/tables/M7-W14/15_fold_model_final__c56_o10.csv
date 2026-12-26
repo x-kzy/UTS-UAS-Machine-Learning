@@ -1,0 +1,4 @@
+﻿,fold,n_train,n_cal,n_eval,exceed_rate,alarm_rate,converged
+3,1,1678,770,734,0.0000,0.0000,True
+4,2,3184,805,757,0.0000,0.0000,True
+5,3,4747,1043,999,0.0020,0.0000,True

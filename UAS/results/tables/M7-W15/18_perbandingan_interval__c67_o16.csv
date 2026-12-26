@@ -1,0 +1,3 @@
+﻿event_id,detected_UTS,delay_min_UTS,detected_UAS,delay_min_UAS
+F03,True,5.0000,True,20.0000
+F04,True,5.0000,False,

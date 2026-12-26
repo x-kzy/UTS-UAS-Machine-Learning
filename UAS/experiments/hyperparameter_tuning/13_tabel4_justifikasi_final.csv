@@ -1,0 +1,7 @@
+﻿Kriteria,Bukti,Alasan
+AP validasi,0.3008 (batas 0.2874); AP maksimum kandidat 0.3773,Menjaga kemampuan pemeringkatan
+Ketepatan alarm,F1 0.2700; recall 97.80%; 2/2 laporan,F1 maksimum atau near-tie dengan syarat eksperimen
+Beban alarm,9.16% vs baseline 9.79%,Tidak melebihi baseline validasi
+Stabilitas,AP blok mean 0.5073; SD 0.5723; fold alarm 0.00% ± 0.00%,Fold referensi tanpa laporan positif
+Kompleksitas dan waktu,5 dimensi masuk model; fit 0.071s; prediksi 0.021s,Bandingkan dimensi dan biaya komputasi pada runtime ini
+Aturan keputusan,P99.9; k=6; ambang 136.677,Dikunci sebelum benchmark; 2/2093 pelampauan kalibrasi

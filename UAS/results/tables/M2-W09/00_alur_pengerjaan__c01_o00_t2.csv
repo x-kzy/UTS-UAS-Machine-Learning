@@ -1,0 +1,7 @@
+﻿Materi,Penerapan
+W09,GMM (kepadatan) dan One-Class SVM (margin/kernel)
+W10,"Precision, recall, F1, ambang alarm dan interpretasi fitur"
+W11,Representasi data dan pipeline; metode NLP tidak digunakan pada sensor numerik
+W12,"AP, PR/ROC curve, learning curve dan robustness"
+W13,"Tuning, validasi temporal dan pemilihan model"
+W14,Interpretasi global/lokal dan pencarian konfigurasi; tanpa klaim SHAP atau AutoML end-to-end

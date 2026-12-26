@@ -1,0 +1,4 @@
+﻿timestamp,case,score,exceed,alarm,TP3__mean,TP3__mean_median_train,Motor_current__mean,Motor_current__mean_median_train,Oil_temperature__mean,Oil_temperature__mean_median_train
+2020-06-05 14:15:00,Alarm dalam laporan,8443.7007,1,1,8.1161,8.9530,5.5206,0.0391,75.8142,57.1024
+2020-06-08 12:55:00,Alarm luar laporan,10245.7976,1,1,8.0385,8.9530,5.5973,0.0391,74.1782,57.1024
+2020-06-05 10:15:00,Laporan tanpa alarm,6943.2784,1,0,8.2302,8.9530,5.5497,0.0391,75.4100,57.1024

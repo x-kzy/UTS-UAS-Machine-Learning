@@ -1,0 +1,6 @@
+﻿,model,tag,AP,F1,recall,outside_alarm_rate,eligible,n_model_features,fit_seconds,Kelebihan metode,Keterbatasan metode
+2,GMM,M6_GMM_03,0.3000,0.2687,0.9780,0.0922,True,10,0.1094,Memodelkan kepadatan beberapa pola operasi,Asumsi distribusi/kovarians dan jumlah komponen membatasi kecocokan
+10,IsolationForest,M4_IsolationForest,0.1660,0.4424,0.9698,0.0420,False,10,0.7734,Memanfaatkan isolasi acak tanpa asumsi Gaussian,Skor dan alarm dipengaruhi subsampling dan karakter data
+5,KMeans,M6_KMeans_02,0.2975,0.2699,0.9780,0.0917,True,10,0.0658,Jarak centroid sederhana; cepat dan mudah dibandingkan,Peka terhadap skala dan bentuk cluster; pola nonlinier mungkin terlewat
+7,OCSVM,M6_OCSVM_20,0.3757,0.2699,0.9780,0.0917,True,10,0.2083,Batas nonlinier untuk pola referensi,"Peka terhadap nu, gamma, skala, dan jumlah support vector"
+1,PCA_KMeans,M6_PCA_KMeans_01,0.3008,0.2700,0.9780,0.0916,True,5,0.0709,Mengurangi dimensi sebelum pengelompokan,Komponen PCA dapat menyisihkan sinyal anomali ber-variansi kecil

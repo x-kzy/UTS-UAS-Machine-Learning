@@ -1,0 +1,5 @@
+<IPython.core.display.HTML object>
+
+Batch raw harus dimulai di awal jendela dan berakhir pada batas jendela yang lengkap; streaming parsial memerlukan buffer eksternal.
+
+<IPython.core.display.HTML object>

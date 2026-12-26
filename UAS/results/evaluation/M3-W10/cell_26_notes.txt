@@ -1,0 +1,9 @@
+<IPython.core.display.HTML object>
+
+<IPython.core.display.HTML object>
+
+<IPython.core.display.HTML object>
+
+**Hasil M3:** C_dasar_seleksi, 10 fitur efektif; AP 0.2975. Selisih AP 29 fitur terhadap 25 fitur UTS: +0.000100.
+
+<IPython.core.display.HTML object>

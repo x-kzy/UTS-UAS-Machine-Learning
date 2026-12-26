@@ -1,0 +1,13 @@
+﻿timestamp,case,group,original_score,replaced_score,score_drop
+2020-06-05 14:15:00,Alarm dalam laporan,Tekanan,8443.7007,104.9851,8338.7156
+2020-06-05 14:15:00,Alarm dalam laporan,Suhu oli,8443.7007,8310.4269,133.2739
+2020-06-05 14:15:00,Alarm dalam laporan,Arus/beban motor,8443.7007,8469.4261,-25.7254
+2020-06-05 14:15:00,Alarm dalam laporan,Status digital,8443.7007,6909.1059,1534.5949
+2020-06-08 12:55:00,Alarm luar laporan,Tekanan,10245.7976,43.9755,10201.8221
+2020-06-08 12:55:00,Alarm luar laporan,Suhu oli,10245.7976,10103.3424,142.4552
+2020-06-08 12:55:00,Alarm luar laporan,Arus/beban motor,10245.7976,10275.1128,-29.3152
+2020-06-08 12:55:00,Alarm luar laporan,Status digital,10245.7976,9403.2273,842.5703
+2020-06-05 10:15:00,Laporan tanpa alarm,Tekanan,6943.2784,33.5496,6909.7288
+2020-06-05 10:15:00,Laporan tanpa alarm,Suhu oli,6943.2784,6801.1587,142.1196
+2020-06-05 10:15:00,Laporan tanpa alarm,Arus/beban motor,6943.2784,6969.2841,-26.0058
+2020-06-05 10:15:00,Laporan tanpa alarm,Status digital,6943.2784,6943.2784,0.0000

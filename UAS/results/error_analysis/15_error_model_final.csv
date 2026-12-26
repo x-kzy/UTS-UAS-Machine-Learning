@@ -1,0 +1,5 @@
+﻿kategori,jumlah,median_score,min_score,max_score
+Alarm luar laporan,1100,707.8078,249.1060,10245.7976
+Laporan + alarm,558,6422.4450,4755.8758,8443.7007
+Laporan tanpa alarm,67,94.3622,26.2373,6943.2784
+Luar laporan tanpa alarm,20190,12.6639,0.3622,7913.4897

@@ -1,0 +1,6 @@
+﻿model,converged,jumlah_fit
+GMM,True,20
+IsolationForest,True,15
+KMeans,True,39
+OCSVM,True,40
+PCA_KMeans,True,23

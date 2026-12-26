@@ -1,0 +1,15 @@
+# M5-W12 - tables
+
+- [10_distribusi_error](10_distribusi_error__c34_o00.csv) (cell 34, output 0)
+- [10_contoh_kasus](10_contoh_kasus__c34_o02.csv) (cell 34, output 2)
+- [10_segmentasi](10_segmentasi__c34_o06.csv) (cell 34, output 6)
+- [10_laporan_validasi](10_laporan_validasi__c34_o10.csv) (cell 34, output 10)
+- [10_karakteristik_error](10_karakteristik_error__c36_o00.csv) (cell 36, output 0)
+- [10_pergeseran_median_bulanan](10_pergeseran_median_bulanan__c36_o04.csv) (cell 36, output 4)
+- [11_sensitivitas](11_sensitivitas__c38_o00.csv) (cell 38, output 0)
+- [11_sensitivitas_batas_laporan](11_sensitivitas_batas_laporan__c40_o00.csv) (cell 40, output 0)
+- [12_learning_curve](12_learning_curve__c42_o00.csv) (cell 42, output 0)
+- [12_robustness](12_robustness__c42_o06.csv) (cell 42, output 6)
+- [12_temuan_diagnostik](12_temuan_diagnostik__c42_o10.csv) (cell 42, output 10)
+- [12_temuan_diagnostik_tampilan_alternatif](12_temuan_diagnostik_tampilan_alternatif__c42_o12.csv) (cell 42, output 12)
+- [12_robustness_lanjutan_ringkas](12_robustness_lanjutan_ringkas__c44_o02.csv) (cell 44, output 2)

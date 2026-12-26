@@ -1,0 +1,15 @@
+<IPython.core.display.HTML object>
+
+<IPython.core.display.HTML object>
+
+<IPython.core.display.HTML object>
+
+<IPython.core.display.HTML object>
+
+<IPython.core.display.HTML object>
+
+<IPython.core.display.HTML object>
+
+**Temuan:** 3 fitur konstan; korelasi terkuat COMP__duty dan MPG__duty (r=1.000).
+
+<IPython.core.display.HTML object>

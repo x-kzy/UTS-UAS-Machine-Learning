@@ -1,0 +1,5 @@
+﻿model,parameter_awal,fitur_input,ambang_P99,persistensi
+KMeans,"{'n_clusters': 3, 'n_init': 10, 'max_iter': 300, 'random_state': 42}",25,45.6311,3
+PCA_KMeans,"{'n_clusters': 3, 'n_init': 10, 'max_iter': 300, 'random_state': 42, 'PCA_variance_target': 0.95, 'PCA_n_components_actual': 7, 'PCA_variance_actual': 0.9569}",25,36.7491,3
+IsolationForest,"{'n_estimators': 200, 'max_samples': 256, 'contamination': 'auto', 'random_state': 42}",25,0.6592,3
+GMM,"{'n_components': 3, 'covariance_type': 'diag', 'reg_covar': 0.0001, 'n_init': 2, 'max_iter': 300, 'random_state': 42}",25,51.2425,3

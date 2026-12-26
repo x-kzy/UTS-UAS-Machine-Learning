@@ -1,0 +1,9 @@
+﻿window_end,score,exceed,alarm,y_report,event_number,kategori,mode,TP3__mean,Motor_current__mean,Oil_temperature__mean
+2020-04-18 00:35:00,11132.4947,1,0,1,1,Laporan tanpa alarm,Rendah,8.7719,5.6944,72.9650
+2020-04-18 00:30:00,10404.4317,1,0,1,1,Laporan tanpa alarm,Rendah,8.5286,5.6839,72.3342
+2020-05-30 06:00:00,38.0990,0,0,1,2,Laporan tanpa alarm,Rendah,9.7787,4.5390,74.9417
+2020-05-13 14:00:00,18282.2670,1,1,0,0,Alarm luar laporan,Rendah,9.1074,5.5652,64.0142
+2020-05-13 13:55:00,18204.2316,1,1,0,0,Alarm luar laporan,Rendah,9.5363,5.5740,62.3839
+2020-05-13 16:05:00,17177.2765,1,1,0,0,Alarm luar laporan,Rendah,7.5931,5.4125,70.1935
+2020-05-13 16:00:00,17166.2744,1,1,0,0,Alarm luar laporan,Rendah,7.5795,5.4073,70.1817
+2020-05-13 20:00:00,17157.6122,1,1,0,0,Alarm luar laporan,Rendah,7.5957,5.2119,68.1358

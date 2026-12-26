@@ -1,0 +1,21 @@
+<IPython.core.display.HTML object>
+
+<IPython.core.display.HTML object>
+
+<IPython.core.display.HTML object>
+
+<IPython.core.display.HTML object>
+
+Reproduksi UTS: 3/3 model cocok dengan AP arsip (toleransi 0,0001) dan FP/FN yang sama.
+
+<IPython.core.display.HTML object>
+
+<IPython.core.display.HTML object>
+
+<IPython.core.display.HTML object>
+
+<IPython.core.display.HTML object>
+
+**Benchmark:** AP 0.8659, F1 0.4888; 1/2 laporan terdeteksi.
+
+<IPython.core.display.HTML object>
