@@ -21,7 +21,7 @@ Dosen pengampu: Dr. Al Hamidy Hazidar, S.Kom., M.I.T.
 Klik laporan per minggu untuk membuka PDF lengkap, termasuk cover, capaian dan bukti asli. M7 meliputi dua pertemuan.
 
 | Minggu | Milestone | Fokus | Laporan PDF | Dokumentasi |
-| :---: | :---: | :--- | :---: | :---: |
+| :---: | :---: | :---: | :---: | :---: |
 | 9 | M2 | Review UTS, baseline dan pengembangan GMM | [Buka PDF](reports/M2/Milestone_2_Minggu_09.pdf) | [Bukti hasil](reports/M2/README.md) |
 | 10 | M3 | Analisis distribusi, rekayasa dan seleksi fitur | [Buka PDF](reports/M3/Milestone_3_Minggu_10.pdf) | [Bukti hasil](reports/M3/README.md) |
 | 11 | M4 | Pengembangan One-Class SVM dan perbandingan lima model | [Buka PDF](reports/M4/Milestone_4_Minggu_11.pdf) | [Bukti hasil](reports/M4/README.md) |
