@@ -1,8 +1,16 @@
 <!-- B10-UAS-NAV-BEGIN -->
-# Machine Learning | Project B10 - Kelompok 5
 
-| [![Versi UTS](https://img.shields.io/badge/BUKA-VERSI%20UTS-64748b?style=for-the-badge)](https://github.com/x-kzy/UTS-UAS-Machine-Learning/tree/070d0ac4fbf5ad8c0dae7fc0d320ca8277dbe0ae) | [![Versi UAS](https://img.shields.io/badge/BUKA-VERSI%20UAS-167d56?style=for-the-badge)](UAS/README.md) |
-| :---: | :---: |
+<h1 align="center">Machine Learning | Project B10 - Kelompok 5</h1>
+
+<p align="center">
+  <a href="https://github.com/x-kzy/UTS-UAS-Machine-Learning/tree/070d0ac4fbf5ad8c0dae7fc0d320ca8277dbe0ae">
+    <img src="https://img.shields.io/badge/BUKA-VERSI%20UTS-64748b?style=for-the-badge" alt="Versi UTS">
+  </a>
+  &nbsp;&nbsp;
+  <a href="UAS/README.md">
+    <img src="https://img.shields.io/badge/BUKA-VERSI%20UAS-167d56?style=for-the-badge" alt="Versi UAS">
+  </a>
+</p>
 
 <!-- B10-UAS-NAV-END -->
 
